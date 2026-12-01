@@ -6,14 +6,26 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇭 TH 01 - lyqsp"
+        "🇹🇭 TH 01 - lyqsp",
+        "🇹🇭 TH 02 - lyqsp",
+        "🇹🇭 TH 03 - lyqsp",
+        "🇹🇭 TH 04 - lyqsp",
+        "🇹🇭 TH 05 - lyqsp",
+        "🇹🇭 TH 06 - lyqsp",
+        "🇹🇭 TH 07 - lyqsp"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇭 TH 01 - lyqsp"
+        "🇹🇭 TH 01 - lyqsp",
+        "🇹🇭 TH 02 - lyqsp",
+        "🇹🇭 TH 03 - lyqsp",
+        "🇹🇭 TH 04 - lyqsp",
+        "🇹🇭 TH 05 - lyqsp",
+        "🇹🇭 TH 06 - lyqsp",
+        "🇹🇭 TH 07 - lyqsp"
       ],
       "url": "https://www.google.com/generate_204"
     },
