@@ -4,29 +4,26 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇱🇹 LT 01 - lyqsp
+- name: 🇺🇦 UA 01 - lyqsp
   type: vless
-  server: 89.40.0.183
+  server: 65.109.244.114
   port: 443
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  uuid: 93e81c90-4691-4019-85d1-1f04706f0da3
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-  servername: bdc5a0t.lt3.h1clayd.click
-  client-fingerprint: firefox
+  servername: static.2.248.225.46.clients.your-server.de
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇱🇹 LT 01 - lyqsp
+  - 🇺🇦 UA 01 - lyqsp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇱🇹 LT 01 - lyqsp
+  - 🇺🇦 UA 01 - lyqsp
 rules:
 - MATCH,PROXIES
