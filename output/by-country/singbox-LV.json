@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇱🇻 LV 01 - lyqsp",
+        "🇱🇻 LV 02 - lyqsp",
+        "🇱🇻 LV 03 - lyqsp",
+        "🇱🇻 LV 04 - lyqsp",
+        "🇱🇻 LV 05 - lyqsp",
+        "🇱🇻 LV 06 - lyqsp",
+        "🇱🇻 LV 07 - lyqsp",
+        "🇱🇻 LV 08 - lyqsp",
+        "🇱🇻 LV 09 - lyqsp",
+        "🇱🇻 LV 10 - lyqsp",
+        "🇱🇻 LV 11 - lyqsp"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇱🇻 LV 01 - lyqsp",
+        "🇱🇻 LV 02 - lyqsp",
+        "🇱🇻 LV 03 - lyqsp",
+        "🇱🇻 LV 04 - lyqsp",
+        "🇱🇻 LV 05 - lyqsp",
+        "🇱🇻 LV 06 - lyqsp",
+        "🇱🇻 LV 07 - lyqsp",
+        "🇱🇻 LV 08 - lyqsp",
+        "🇱🇻 LV 09 - lyqsp",
+        "🇱🇻 LV 10 - lyqsp",
+        "🇱🇻 LV 11 - lyqsp"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
