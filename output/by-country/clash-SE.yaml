@@ -5,60 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇪 SE 01 - lyqsp
-  type: vmess
-  server: 62.93.166.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇪 SE 02 - lyqsp
-  type: vless
-  server: 196.196.148.227
-  port: 443
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-  servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: chrome
-- name: 🇸🇪 SE 03 - lyqsp
-  type: ss
-  server: 138.199.55.243
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇪 SE 04 - lyqsp
-  type: vless
-  server: 5.178.109.174
-  port: 14430
-  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 5.178.109.174
-- name: 🇸🇪 SE 05 - lyqsp
-  type: vmess
-  server: 62.93.166.184
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇪 SE 06 - lyqsp
   type: vless
   server: 196.196.148.227
   port: 443
@@ -70,7 +16,35 @@ proxies:
     public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
   servername: 6d0d3ct.se5.h1clayd.shop
   client-fingerprint: firefox
-- name: 🇸🇪 SE 07 - lyqsp
+- name: 🇸🇪 SE 02 - lyqsp
+  type: vless
+  server: 31.59.41.159
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 03 - lyqsp
+  type: vless
+  server: 45.9.18.119
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 04 - lyqsp
   type: vmess
   server: 62.93.166.184
   port: 1270
@@ -81,6 +55,404 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇸🇪 SE 05 - lyqsp
+  type: ss
+  server: 138.199.55.243
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 06 - lyqsp
+  type: vless
+  server: 193.168.197.68
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 07 - lyqsp
+  type: vless
+  server: 31.57.27.38
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 08 - lyqsp
+  type: vless
+  server: 185.159.75.65
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 09 - lyqsp
+  type: vmess
+  server: 62.93.166.184
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 10 - lyqsp
+  type: vless
+  server: 151.245.140.223
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 11 - lyqsp
+  type: vmess
+  server: 138.199.55.230
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇸🇪 SE 12 - lyqsp
+  type: vless
+  server: 87.239.251.254
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 13 - lyqsp
+  type: vless
+  server: 138.124.80.13
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 14 - lyqsp
+  type: vless
+  server: 185.186.78.15
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 15 - lyqsp
+  type: vless
+  server: 5.175.236.36
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 16 - lyqsp
+  type: vless
+  server: 188.130.206.87
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 17 - lyqsp
+  type: ss
+  server: 138.199.55.243
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇪 SE 18 - lyqsp
+  type: vless
+  server: 37.203.209.26
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 19 - lyqsp
+  type: vless
+  server: 172.232.149.77
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 20 - lyqsp
+  type: vless
+  server: 151.243.145.139
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 21 - lyqsp
+  type: vless
+  server: 89.22.238.215
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 22 - lyqsp
+  type: vless
+  server: 158.179.206.143
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 23 - lyqsp
+  type: vless
+  server: 91.217.76.192
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 24 - lyqsp
+  type: vless
+  server: 196.196.148.227
+  port: 443
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: chrome
+- name: 🇸🇪 SE 25 - lyqsp
+  type: vless
+  server: 37.252.9.236
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 26 - lyqsp
+  type: vless
+  server: 138.124.25.223
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 27 - lyqsp
+  type: vless
+  server: 81.85.74.208
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 28 - lyqsp
+  type: vless
+  server: 91.211.114.208
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 29 - lyqsp
+  type: vless
+  server: 84.32.154.0
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 30 - lyqsp
+  type: vless
+  server: 82.25.174.66
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 31 - lyqsp
+  type: vless
+  server: 177.3.209.36
+  port: 443
+  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: se3.mmgse.dynv6.net
+  network: ws
+  ws-opts:
+    path: /ws-direct-se3
+    headers:
+      Host: se3.mmgse.dynv6.net
+- name: 🇸🇪 SE 32 - lyqsp
+  type: vless
+  server: 193.47.60.247
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 33 - lyqsp
+  type: vless
+  server: 5.175.236.58
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 SE 34 - lyqsp
+  type: vless
+  server: 16.170.253.163
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
 proxy-groups:
 - name: PROXIES
   type: select
@@ -93,6 +465,33 @@ proxy-groups:
   - 🇸🇪 SE 05 - lyqsp
   - 🇸🇪 SE 06 - lyqsp
   - 🇸🇪 SE 07 - lyqsp
+  - 🇸🇪 SE 08 - lyqsp
+  - 🇸🇪 SE 09 - lyqsp
+  - 🇸🇪 SE 10 - lyqsp
+  - 🇸🇪 SE 11 - lyqsp
+  - 🇸🇪 SE 12 - lyqsp
+  - 🇸🇪 SE 13 - lyqsp
+  - 🇸🇪 SE 14 - lyqsp
+  - 🇸🇪 SE 15 - lyqsp
+  - 🇸🇪 SE 16 - lyqsp
+  - 🇸🇪 SE 17 - lyqsp
+  - 🇸🇪 SE 18 - lyqsp
+  - 🇸🇪 SE 19 - lyqsp
+  - 🇸🇪 SE 20 - lyqsp
+  - 🇸🇪 SE 21 - lyqsp
+  - 🇸🇪 SE 22 - lyqsp
+  - 🇸🇪 SE 23 - lyqsp
+  - 🇸🇪 SE 24 - lyqsp
+  - 🇸🇪 SE 25 - lyqsp
+  - 🇸🇪 SE 26 - lyqsp
+  - 🇸🇪 SE 27 - lyqsp
+  - 🇸🇪 SE 28 - lyqsp
+  - 🇸🇪 SE 29 - lyqsp
+  - 🇸🇪 SE 30 - lyqsp
+  - 🇸🇪 SE 31 - lyqsp
+  - 🇸🇪 SE 32 - lyqsp
+  - 🇸🇪 SE 33 - lyqsp
+  - 🇸🇪 SE 34 - lyqsp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -105,5 +504,32 @@ proxy-groups:
   - 🇸🇪 SE 05 - lyqsp
   - 🇸🇪 SE 06 - lyqsp
   - 🇸🇪 SE 07 - lyqsp
+  - 🇸🇪 SE 08 - lyqsp
+  - 🇸🇪 SE 09 - lyqsp
+  - 🇸🇪 SE 10 - lyqsp
+  - 🇸🇪 SE 11 - lyqsp
+  - 🇸🇪 SE 12 - lyqsp
+  - 🇸🇪 SE 13 - lyqsp
+  - 🇸🇪 SE 14 - lyqsp
+  - 🇸🇪 SE 15 - lyqsp
+  - 🇸🇪 SE 16 - lyqsp
+  - 🇸🇪 SE 17 - lyqsp
+  - 🇸🇪 SE 18 - lyqsp
+  - 🇸🇪 SE 19 - lyqsp
+  - 🇸🇪 SE 20 - lyqsp
+  - 🇸🇪 SE 21 - lyqsp
+  - 🇸🇪 SE 22 - lyqsp
+  - 🇸🇪 SE 23 - lyqsp
+  - 🇸🇪 SE 24 - lyqsp
+  - 🇸🇪 SE 25 - lyqsp
+  - 🇸🇪 SE 26 - lyqsp
+  - 🇸🇪 SE 27 - lyqsp
+  - 🇸🇪 SE 28 - lyqsp
+  - 🇸🇪 SE 29 - lyqsp
+  - 🇸🇪 SE 30 - lyqsp
+  - 🇸🇪 SE 31 - lyqsp
+  - 🇸🇪 SE 32 - lyqsp
+  - 🇸🇪 SE 33 - lyqsp
+  - 🇸🇪 SE 34 - lyqsp
 rules:
 - MATCH,PROXIES

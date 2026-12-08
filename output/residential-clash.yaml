@@ -4,7 +4,21 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇺🇸 美国 (United States) 01 (家宽) - lyqsp
+- name: 🇨🇦 加拿大 (Canada) 01 (家宽) - lyqsp
+  type: vless
+  server: 184.107.141.234
+  port: 443
+  uuid: bf4d05cd-d7b3-44c5-96d2-7588d771f6ec
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: wallweb-bf4d-web-9d1f46e9.hosted.cumin.dev
+- name: 🇺🇸 美国 (United States) 02 (家宽) - lyqsp
   type: vless
   server: 2.27.243.120
   port: 443
@@ -13,17 +27,35 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: germanyhetz.onlineblog.ir
+- name: 🇳🇱 荷兰 (Netherlands) 03 (家宽) - lyqsp
+  type: vless
+  server: 162.159.152.4
+  port: 443
+  uuid: f2a73750-3087-48ff-a763-1348c15dce68
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: rAyAn-007.mAxImA.DpDnS.OrG
+  network: ws
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      Host: rAyAn-007.mAxImA.DpDnS.OrG
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 美国 (United States) 01 (家宽) - lyqsp
+  - 🇨🇦 加拿大 (Canada) 01 (家宽) - lyqsp
+  - 🇺🇸 美国 (United States) 02 (家宽) - lyqsp
+  - 🇳🇱 荷兰 (Netherlands) 03 (家宽) - lyqsp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 (United States) 01 (家宽) - lyqsp
+  - 🇨🇦 加拿大 (Canada) 01 (家宽) - lyqsp
+  - 🇺🇸 美国 (United States) 02 (家宽) - lyqsp
+  - 🇳🇱 荷兰 (Netherlands) 03 (家宽) - lyqsp
 rules:
 - MATCH,PROXIES
