@@ -13,10 +13,10 @@ proxies:
   udp: true
 - name: 🇨🇭 CH 02 - lyqsp
   type: ss
-  server: 208.69.78.133
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: ncIkubmoDGslAA
+  server: 79.127.184.75
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇨🇭 CH 03 - lyqsp
   type: vless
@@ -31,18 +31,23 @@ proxies:
   servername: www.apple.com
   client-fingerprint: chrome
 - name: 🇨🇭 CH 04 - lyqsp
+  type: vless
+  server: 208.69.78.217
+  port: 2053
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇨🇭 CH 05 - lyqsp
   type: ss
-  server: leviko-ch3479.shopingggg.ir
+  server: 23.166.88.127
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇨🇭 CH 05 - lyqsp
-  type: ss
-  server: leviko-ch6289.shopingggg.ir
-  port: 443
-  cipher: chacha20-ietf-poly1305
-  password: ncIkubmoDGslAA
   udp: true
 - name: 🇨🇭 CH 06 - lyqsp
   type: ss
@@ -62,7 +67,76 @@ proxies:
   reality-opts:
     public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
   servername: www.apple.com
+  client-fingerprint: ios
+- name: 🇨🇭 CH 08 - lyqsp
+  type: vless
+  server: 208.69.78.217
+  port: 2053
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇨🇭 CH 09 - lyqsp
+  type: vless
+  server: 208.69.78.217
+  port: 2053
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+  servername: www.apple.com
   client-fingerprint: firefox
+- name: 🇨🇭 CH 10 - lyqsp
+  type: vless
+  server: 208.69.78.217
+  port: 2053
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+  servername: www.apple.com
+  client-fingerprint: firefox
+- name: 🇨🇭 CH 11 - lyqsp
+  type: ss
+  server: leviko-ch3479.shopingggg.ir
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 CH 12 - lyqsp
+  type: ss
+  server: leviko-ch6289.shopingggg.ir
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: ncIkubmoDGslAA
+  udp: true
+- name: 🇨🇭 CH 13 - lyqsp
+  type: vless
+  server: 208.69.78.217
+  port: 2053
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+  servername: www.apple.com
+  client-fingerprint: edge
+- name: 🇨🇭 CH 14 - lyqsp
+  type: ss
+  server: 23.166.88.189
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -75,6 +149,13 @@ proxy-groups:
   - 🇨🇭 CH 05 - lyqsp
   - 🇨🇭 CH 06 - lyqsp
   - 🇨🇭 CH 07 - lyqsp
+  - 🇨🇭 CH 08 - lyqsp
+  - 🇨🇭 CH 09 - lyqsp
+  - 🇨🇭 CH 10 - lyqsp
+  - 🇨🇭 CH 11 - lyqsp
+  - 🇨🇭 CH 12 - lyqsp
+  - 🇨🇭 CH 13 - lyqsp
+  - 🇨🇭 CH 14 - lyqsp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -87,5 +168,12 @@ proxy-groups:
   - 🇨🇭 CH 05 - lyqsp
   - 🇨🇭 CH 06 - lyqsp
   - 🇨🇭 CH 07 - lyqsp
+  - 🇨🇭 CH 08 - lyqsp
+  - 🇨🇭 CH 09 - lyqsp
+  - 🇨🇭 CH 10 - lyqsp
+  - 🇨🇭 CH 11 - lyqsp
+  - 🇨🇭 CH 12 - lyqsp
+  - 🇨🇭 CH 13 - lyqsp
+  - 🇨🇭 CH 14 - lyqsp
 rules:
 - MATCH,PROXIES
