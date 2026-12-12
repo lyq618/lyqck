@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇬 新加坡 (Singapore) 01 - lyqsp
+  type: ss
+  server: leviko-sg9462.shopingggg.ir
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬 新加坡 (Singapore) 02 - lyqsp
   type: vmess
   server: 149.88.23.207
   port: 18000
@@ -14,7 +21,7 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 02 - lyqsp
+- name: 🇸🇬 新加坡 (Singapore) 03 - lyqsp
   type: vless
   server: 103.106.229.177
   port: 21001
@@ -26,33 +33,9 @@ proxies:
     public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 03 - lyqsp
-  type: vless
-  server: 103.106.229.177
-  port: 21004
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
 - name: 🇸🇬 新加坡 (Singapore) 04 - lyqsp
-  type: vless
-  server: 103.106.229.177
-  port: 21002
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 05 - lyqsp
   type: vmess
-  server: 149.88.23.202
+  server: 149.88.23.207
   port: 18000
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
@@ -60,6 +43,17 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
+- name: 🇸🇬 新加坡 (Singapore) 05 - lyqsp
+  type: vmess
+  server: 149.88.107.51
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇸🇬 新加坡 (Singapore) 06 - lyqsp
   type: vmess
   server: 149.88.23.207
@@ -72,171 +66,6 @@ proxies:
   skip-cert-verify: true
 - name: 🇸🇬 新加坡 (Singapore) 07 - lyqsp
   type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 08 - lyqsp
-  type: vless
-  server: 103.106.229.177
-  port: 21004
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-  servername: www.cloudflare.com
-  client-fingerprint: random
-- name: 🇸🇬 新加坡 (Singapore) 09 - lyqsp
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 10 - lyqsp
-  type: vless
-  server: 170.114.52.2
-  port: 443
-  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: matrix.phonicsindia.mobi
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇸🇬 新加坡 (Singapore) 11 - lyqsp
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 12 - lyqsp
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 13 - lyqsp
-  type: vless
-  server: 103.106.229.177
-  port: 21004
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇸🇬 新加坡 (Singapore) 14 - lyqsp
-  type: vmess
-  server: 149.88.107.51
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 15 - lyqsp
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 16 - lyqsp
-  type: vmess
-  server: 149.88.107.51
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 17 - lyqsp
-  type: vmess
-  server: 149.88.23.202
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 18 - lyqsp
-  type: vless
-  server: 103.106.229.177
-  port: 21003
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 19 - lyqsp
-  type: vmess
-  server: 149.88.23.202
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 20 - lyqsp
-  type: vmess
-  server: 149.88.107.51
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 21 - lyqsp
-  type: vless
-  server: 103.106.229.177
-  port: 21002
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-  servername: www.cloudflare.com
-  client-fingerprint: random
-- name: 🇸🇬 新加坡 (Singapore) 22 - lyqsp
-  type: vmess
   server: news.zoom.us
   port: 8443
   uuid: bd67fcd2-ec34-40a6-aac6-67731f2d7011
@@ -248,310 +77,10 @@ proxies:
   servername: matrix.phonicsindia.mobi
   network: ws
   ws-opts:
-    path: /
+    path: ''
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🇸🇬 新加坡 (Singapore) 23 - lyqsp
-  type: vless
-  server: 103.106.229.177
-  port: 21002
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇸🇬 新加坡 (Singapore) 24 - lyqsp
-  type: vless
-  server: 172.66.40.229
-  port: 2096
-  uuid: cb6f889c-bce3-40c8-a0a7-271c7fd1a80d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: premium.sahanwickramasinghedev.me
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: premium.sahanwickramasinghedev.me
-- name: 🇸🇬 新加坡 (Singapore) 25 - lyqsp
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 26 - lyqsp
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 27 - lyqsp
-  type: vmess
-  server: 13.140.68.94
-  port: 80
-  uuid: 32adde06-2036-416a-de77-2665d5205883
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /@nkka404
-    headers:
-      Host: ''
-- name: 🇸🇬 新加坡 (Singapore) 28 - lyqsp
-  type: vless
-  server: www.zoom.us
-  port: 443
-  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: matrix.phonicsindia.mobi
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇸🇬 新加坡 (Singapore) 29 - lyqsp
-  type: vmess
-  server: 149.88.107.51
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 30 - lyqsp
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 31 - lyqsp
-  type: vmess
-  server: 149.88.107.51
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 32 - lyqsp
-  type: vless
-  server: 103.106.229.177
-  port: 21002
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-  servername: www.cloudflare.com
-  client-fingerprint: random
-- name: 🇸🇬 新加坡 (Singapore) 33 - lyqsp
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 34 - lyqsp
-  type: ss
-  server: 149.88.106.74
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇬 新加坡 (Singapore) 35 - lyqsp
-  type: ss
-  server: 149.88.107.47
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇬 新加坡 (Singapore) 36 - lyqsp
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 37 - lyqsp
-  type: vless
-  server: 103.106.229.177
-  port: 21001
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-  servername: www.cloudflare.com
-  client-fingerprint: random
-- name: 🇸🇬 新加坡 (Singapore) 38 - lyqsp
-  type: vmess
-  server: 149.88.23.202
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 39 - lyqsp
-  type: vmess
-  server: 149.88.23.202
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 40 - lyqsp
-  type: vmess
-  server: 149.88.107.51
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇸🇬 新加坡 (Singapore) 41 - lyqsp
-  type: vmess
-  server: 149.88.107.51
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 42 - lyqsp
-  type: vless
-  server: 103.106.229.177
-  port: 21002
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 43 - lyqsp
-  type: vmess
-  server: 149.88.23.202
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 44 - lyqsp
-  type: vmess
-  server: 149.88.107.51
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇬 新加坡 (Singapore) 45 - lyqsp
-  type: vless
-  server: 103.106.229.177
-  port: 21002
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 46 - lyqsp
-  type: vmess
-  server: 149.88.23.207
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 47 - lyqsp
-  type: vless
-  server: 103.106.229.177
-  port: 21001
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 48 - lyqsp
-  type: vless
-  server: 103.106.229.177
-  port: 21004
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇸🇬 新加坡 (Singapore) 49 - lyqsp
-  type: vless
-  server: www.zoom.us
-  port: 443
-  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: matrix.phonicsindia.mobi
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
-- name: 🇸🇬 新加坡 (Singapore) 50 - lyqsp
+- name: 🇸🇬 新加坡 (Singapore) 08 - lyqsp
   type: vless
   server: 170.114.52.2
   port: 443
@@ -565,21 +94,42 @@ proxies:
     path: /
     headers:
       Host: matrix.phonicsindia.mobi
-- name: 🇸🇬 新加坡 (Singapore) 51 - lyqsp
-  type: ss
-  server: 149.88.106.73
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇸🇬 新加坡 (Singapore) 52 - lyqsp
+- name: 🇸🇬 新加坡 (Singapore) 09 - lyqsp
   type: ss
   server: 149.88.106.74
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇬 新加坡 (Singapore) 53 - lyqsp
+- name: 🇸🇬 新加坡 (Singapore) 10 - lyqsp
+  type: vless
+  server: 142.91.101.39
+  port: 627
+  uuid: 3f87daa8-3af8-40a0-b655-127911e008dc
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 7nnoiou0z.3xn99hzq2sh7iekktpkeq7rofs3qc8iohrqs4pb9p.workers.dev
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 7nnoiou0z.3xn99hzq2sh7iekktpkeq7rofs3qc8iohrqs4pb9p.workers.dev
+- name: 🇸🇬 新加坡 (Singapore) 11 - lyqsp
+  type: vless
+  server: www.zoom.us
+  port: 443
+  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: matrix.phonicsindia.mobi
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
+- name: 🇸🇬 新加坡 (Singapore) 12 - lyqsp
   type: vmess
   server: 149.88.23.202
   port: 18000
@@ -589,25 +139,34 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: 🇸🇬 新加坡 (Singapore) 54 - lyqsp
+- name: 🇸🇬 新加坡 (Singapore) 13 - lyqsp
+  type: vless
+  server: 45.135.235.255
+  port: 443
+  uuid: 0b7337bf-dcff-432b-9ec6-b4fb6d22fc92
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: worker3.fivon81984.workers.dev
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: worker3.fivon81984.workers.dev
+- name: 🇸🇬 新加坡 (Singapore) 14 - lyqsp
+  type: ss
+  server: leviko-sg9385.shopingggg.ir
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬 新加坡 (Singapore) 15 - lyqsp
   type: ss
   server: 149.88.106.73
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇸🇬 新加坡 (Singapore) 55 - lyqsp
-  type: vless
-  server: 103.106.229.177
-  port: 21001
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -628,46 +187,6 @@ proxy-groups:
   - 🇸🇬 新加坡 (Singapore) 13 - lyqsp
   - 🇸🇬 新加坡 (Singapore) 14 - lyqsp
   - 🇸🇬 新加坡 (Singapore) 15 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 16 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 17 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 18 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 19 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 20 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 21 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 22 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 23 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 24 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 25 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 26 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 27 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 28 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 29 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 30 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 31 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 32 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 33 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 34 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 35 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 36 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 37 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 38 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 39 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 40 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 41 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 42 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 43 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 44 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 45 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 46 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 47 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 48 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 49 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 50 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 51 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 52 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 53 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 54 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 55 - lyqsp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -688,45 +207,5 @@ proxy-groups:
   - 🇸🇬 新加坡 (Singapore) 13 - lyqsp
   - 🇸🇬 新加坡 (Singapore) 14 - lyqsp
   - 🇸🇬 新加坡 (Singapore) 15 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 16 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 17 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 18 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 19 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 20 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 21 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 22 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 23 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 24 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 25 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 26 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 27 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 28 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 29 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 30 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 31 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 32 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 33 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 34 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 35 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 36 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 37 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 38 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 39 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 40 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 41 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 42 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 43 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 44 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 45 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 46 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 47 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 48 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 49 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 50 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 51 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 52 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 53 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 54 - lyqsp
-  - 🇸🇬 新加坡 (Singapore) 55 - lyqsp
 rules:
 - MATCH,PROXIES
