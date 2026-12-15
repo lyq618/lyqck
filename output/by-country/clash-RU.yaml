@@ -6,6 +6,20 @@ log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - lyqsp
   type: vless
+  server: cedar74.tidecanvas.top
+  port: 443
+  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: cedar74.tidecanvas.top
+  network: ws
+  ws-opts:
+    path: /api/wash/v74-de
+    headers:
+      Host: cedar74.tidecanvas.top
+- name: 🇷🇺 俄罗斯 (Russia) 02 - lyqsp
+  type: vless
   server: 45.92.143.22
   port: 443
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
@@ -16,7 +30,19 @@ proxies:
     public-key: tLuVW5LqFhQhjS23o7qxFzBABF_wqm_IOz_G9oKcoz4
   servername: 95e489t.pl17.hopnode.icu
   client-fingerprint: chrome
-- name: 🇷🇺 俄罗斯 (Russia) 02 - lyqsp
+- name: 🇷🇺 俄罗斯 (Russia) 03 - lyqsp
+  type: vless
+  server: 80.66.79.158
+  port: 443
+  uuid: 70dbe40d-1974-49ab-a293-cf6063298321
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
+  servername: 90ac46t.msk1.safetunn.shop
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 04 - lyqsp
   type: ss
   server: 130.49.189.158
   port: 43558
@@ -30,6 +56,8 @@ proxy-groups:
   - AUTO
   - 🇷🇺 俄罗斯 (Russia) 01 - lyqsp
   - 🇷🇺 俄罗斯 (Russia) 02 - lyqsp
+  - 🇷🇺 俄罗斯 (Russia) 03 - lyqsp
+  - 🇷🇺 俄罗斯 (Russia) 04 - lyqsp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -37,5 +65,7 @@ proxy-groups:
   proxies:
   - 🇷🇺 俄罗斯 (Russia) 01 - lyqsp
   - 🇷🇺 俄罗斯 (Russia) 02 - lyqsp
+  - 🇷🇺 俄罗斯 (Russia) 03 - lyqsp
+  - 🇷🇺 俄罗斯 (Russia) 04 - lyqsp
 rules:
 - MATCH,PROXIES
