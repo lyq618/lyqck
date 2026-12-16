@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇳🇵 NP 01 - lyqsp",
+        "🇳🇵 NP 02 - lyqsp",
+        "🇳🇵 NP 03 - lyqsp",
+        "🇳🇵 NP 04 - lyqsp",
+        "🇳🇵 NP 05 - lyqsp",
+        "🇳🇵 NP 06 - lyqsp"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇳🇵 NP 01 - lyqsp",
+        "🇳🇵 NP 02 - lyqsp",
+        "🇳🇵 NP 03 - lyqsp",
+        "🇳🇵 NP 04 - lyqsp",
+        "🇳🇵 NP 05 - lyqsp",
+        "🇳🇵 NP 06 - lyqsp"
+      ],
+      "url": "https://www.google.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}
