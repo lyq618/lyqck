@@ -6,16 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇷🇺 俄罗斯 (Russia) 01 - lyqsp",
-        "🇷🇺 俄罗斯 (Russia) 02 - lyqsp"
+        "🇨🇴 CO 01 - lyqsp",
+        "🇨🇴 CO 02 - lyqsp",
+        "🇨🇴 CO 03 - lyqsp",
+        "🇨🇴 CO 04 - lyqsp"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇺 俄罗斯 (Russia) 01 - lyqsp",
-        "🇷🇺 俄罗斯 (Russia) 02 - lyqsp"
+        "🇨🇴 CO 01 - lyqsp",
+        "🇨🇴 CO 02 - lyqsp",
+        "🇨🇴 CO 03 - lyqsp",
+        "🇨🇴 CO 04 - lyqsp"
       ],
       "url": "https://www.google.com/generate_204"
     },

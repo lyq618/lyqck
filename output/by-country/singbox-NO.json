@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇳🇴 NO 01 - lyqsp"
+        "🇳🇴 NO 01 - lyqsp",
+        "🇳🇴 NO 02 - lyqsp",
+        "🇳🇴 NO 03 - lyqsp",
+        "🇳🇴 NO 04 - lyqsp"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇳🇴 NO 01 - lyqsp"
+        "🇳🇴 NO 01 - lyqsp",
+        "🇳🇴 NO 02 - lyqsp",
+        "🇳🇴 NO 03 - lyqsp",
+        "🇳🇴 NO 04 - lyqsp"
       ],
       "url": "https://www.google.com/generate_204"
     },
