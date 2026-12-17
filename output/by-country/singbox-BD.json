@@ -6,14 +6,30 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇩 BD 01 - lyqsp"
+        "🇧🇩 BD 01 - lyqsp",
+        "🇧🇩 BD 02 - lyqsp",
+        "🇧🇩 BD 03 - lyqsp",
+        "🇧🇩 BD 04 - lyqsp",
+        "🇧🇩 BD 05 - lyqsp",
+        "🇧🇩 BD 06 - lyqsp",
+        "🇧🇩 BD 07 - lyqsp",
+        "🇧🇩 BD 08 - lyqsp",
+        "🇧🇩 BD 09 - lyqsp"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇩 BD 01 - lyqsp"
+        "🇧🇩 BD 01 - lyqsp",
+        "🇧🇩 BD 02 - lyqsp",
+        "🇧🇩 BD 03 - lyqsp",
+        "🇧🇩 BD 04 - lyqsp",
+        "🇧🇩 BD 05 - lyqsp",
+        "🇧🇩 BD 06 - lyqsp",
+        "🇧🇩 BD 07 - lyqsp",
+        "🇧🇩 BD 08 - lyqsp",
+        "🇧🇩 BD 09 - lyqsp"
       ],
       "url": "https://www.google.com/generate_204"
     },
