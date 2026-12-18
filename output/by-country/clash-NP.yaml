@@ -17,8 +17,8 @@ proxies:
   servername: ''
 - name: 🇳🇵 NP 02 - lyqsp
   type: vmess
-  server: 147.136.86.8
-  port: 1270
+  server: 147.136.86.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -47,7 +47,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
 - name: 🇳🇵 NP 05 - lyqsp
   type: vmess
   server: 147.136.86.6
@@ -61,8 +61,8 @@ proxies:
   servername: ''
 - name: 🇳🇵 NP 06 - lyqsp
   type: vmess
-  server: 147.136.86.6
-  port: 11371
+  server: 147.136.86.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -80,8 +80,63 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇳🇵 NP 08 - lyqsp
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇵 NP 09 - lyqsp
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇳🇵 NP 10 - lyqsp
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇳🇵 NP 11 - lyqsp
+  type: vmess
+  server: 147.136.86.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇵 NP 12 - lyqsp
+  type: vmess
+  server: 147.136.86.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇳🇵 NP 13 - lyqsp
   type: vmess
   server: 147.136.86.8
   port: 1270
@@ -105,6 +160,11 @@ proxy-groups:
   - 🇳🇵 NP 06 - lyqsp
   - 🇳🇵 NP 07 - lyqsp
   - 🇳🇵 NP 08 - lyqsp
+  - 🇳🇵 NP 09 - lyqsp
+  - 🇳🇵 NP 10 - lyqsp
+  - 🇳🇵 NP 11 - lyqsp
+  - 🇳🇵 NP 12 - lyqsp
+  - 🇳🇵 NP 13 - lyqsp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -118,5 +178,10 @@ proxy-groups:
   - 🇳🇵 NP 06 - lyqsp
   - 🇳🇵 NP 07 - lyqsp
   - 🇳🇵 NP 08 - lyqsp
+  - 🇳🇵 NP 09 - lyqsp
+  - 🇳🇵 NP 10 - lyqsp
+  - 🇳🇵 NP 11 - lyqsp
+  - 🇳🇵 NP 12 - lyqsp
+  - 🇳🇵 NP 13 - lyqsp
 rules:
 - MATCH,PROXIES
