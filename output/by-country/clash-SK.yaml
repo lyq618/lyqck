@@ -47,7 +47,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇸🇰 SK 05 - lyqsp
   type: vmess
   server: 217.79.119.67
@@ -58,7 +58,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇸🇰 SK 06 - lyqsp
   type: vmess
   server: 178.83.150.8
