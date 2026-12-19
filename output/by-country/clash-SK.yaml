@@ -17,39 +17,6 @@ proxies:
   servername: ''
 - name: 🇸🇰 SK 02 - lyqsp
   type: vmess
-  server: 178.83.150.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇰 SK 03 - lyqsp
-  type: vmess
-  server: 178.83.150.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 178.83.150.6
-- name: 🇸🇰 SK 04 - lyqsp
-  type: vmess
-  server: 217.79.119.67
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇸🇰 SK 05 - lyqsp
-  type: vmess
   server: 217.79.119.67
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -59,7 +26,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇸🇰 SK 06 - lyqsp
+- name: 🇸🇰 SK 03 - lyqsp
   type: vmess
   server: 178.83.150.8
   port: 1270
@@ -70,9 +37,31 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇰 SK 07 - lyqsp
+- name: 🇸🇰 SK 04 - lyqsp
+  type: vmess
+  server: 178.83.150.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇰 SK 05 - lyqsp
   type: vmess
   server: 178.83.150.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇸🇰 SK 06 - lyqsp
+  type: vmess
+  server: 217.79.119.67
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -92,7 +81,6 @@ proxy-groups:
   - 🇸🇰 SK 04 - lyqsp
   - 🇸🇰 SK 05 - lyqsp
   - 🇸🇰 SK 06 - lyqsp
-  - 🇸🇰 SK 07 - lyqsp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -104,6 +92,5 @@ proxy-groups:
   - 🇸🇰 SK 04 - lyqsp
   - 🇸🇰 SK 05 - lyqsp
   - 🇸🇰 SK 06 - lyqsp
-  - 🇸🇰 SK 07 - lyqsp
 rules:
 - MATCH,PROXIES

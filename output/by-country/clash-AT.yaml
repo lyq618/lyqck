@@ -5,22 +5,8 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇦🇹 AT 01 - lyqsp
-  type: ss
-  server: 154.47.19.43
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇹 AT 02 - lyqsp
-  type: ss
-  server: 31.77.117.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇹 AT 03 - lyqsp
   type: vmess
-  server: 154.47.19.225
+  server: 82.110.60.89
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -28,10 +14,24 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: 82.110.60.89
+- name: 🇦🇹 AT 02 - lyqsp
+  type: ss
+  server: 152.53.1.57
+  port: 8388
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  udp: true
+- name: 🇦🇹 AT 03 - lyqsp
+  type: ss
+  server: 82.110.60.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇦🇹 AT 04 - lyqsp
   type: vmess
-  server: 82.110.60.33
+  server: 82.110.60.60
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -53,7 +53,7 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇦🇹 AT 06 - lyqsp
   type: vmess
-  server: 82.110.60.89
+  server: 31.77.117.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -63,13 +63,6 @@ proxies:
   skip-cert-verify: true
   servername: None
 - name: 🇦🇹 AT 07 - lyqsp
-  type: ss
-  server: 82.110.60.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇦🇹 AT 08 - lyqsp
   type: vmess
   server: 82.110.60.89
   port: 1270
@@ -79,15 +72,37 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 82.110.60.89
-- name: 🇦🇹 AT 09 - lyqsp
+  servername: None
+- name: 🇦🇹 AT 08 - lyqsp
   type: ss
-  server: 152.53.1.57
-  port: 8388
-  cipher: chacha20-ietf-poly1305
-  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  server: 31.77.117.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇦🇹 AT 09 - lyqsp
+  type: vmess
+  server: 82.110.60.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇦🇹 AT 10 - lyqsp
+  type: vmess
+  server: 82.110.60.89
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇦🇹 AT 11 - lyqsp
   type: vmess
   server: 154.47.19.45
   port: 11371
@@ -98,9 +113,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇦🇹 AT 11 - lyqsp
+- name: 🇦🇹 AT 12 - lyqsp
   type: vmess
-  server: 154.47.19.226
+  server: 82.110.60.96
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -108,18 +123,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇦🇹 AT 12 - lyqsp
-  type: vmess
-  server: 82.110.60.89
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇦🇹 AT 13 - lyqsp
   type: vmess
   server: 95.177.87.46
@@ -133,7 +137,7 @@ proxies:
   servername: ''
 - name: 🇦🇹 AT 14 - lyqsp
   type: vmess
-  server: 82.110.60.96
+  server: 154.47.19.226
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -141,10 +145,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇦🇹 AT 15 - lyqsp
   type: vmess
-  server: 31.77.117.17
+  server: 154.47.19.225
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -152,7 +156,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: xmfhlpy.com
+- name: 🇦🇹 AT 16 - lyqsp
+  type: ss
+  server: 154.47.19.43
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -173,6 +184,7 @@ proxy-groups:
   - 🇦🇹 AT 13 - lyqsp
   - 🇦🇹 AT 14 - lyqsp
   - 🇦🇹 AT 15 - lyqsp
+  - 🇦🇹 AT 16 - lyqsp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -193,5 +205,6 @@ proxy-groups:
   - 🇦🇹 AT 13 - lyqsp
   - 🇦🇹 AT 14 - lyqsp
   - 🇦🇹 AT 15 - lyqsp
+  - 🇦🇹 AT 16 - lyqsp
 rules:
 - MATCH,PROXIES

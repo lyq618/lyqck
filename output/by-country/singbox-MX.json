@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇲🇽 MX 01 - lyqsp"
+        "🇲🇽 MX 01 - lyqsp",
+        "🇲🇽 MX 02 - lyqsp",
+        "🇲🇽 MX 03 - lyqsp",
+        "🇲🇽 MX 04 - lyqsp"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇲🇽 MX 01 - lyqsp"
+        "🇲🇽 MX 01 - lyqsp",
+        "🇲🇽 MX 02 - lyqsp",
+        "🇲🇽 MX 03 - lyqsp",
+        "🇲🇽 MX 04 - lyqsp"
       ],
       "url": "https://www.google.com/generate_204"
     },
