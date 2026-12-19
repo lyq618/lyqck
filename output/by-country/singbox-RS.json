@@ -6,14 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇷🇸 RS 01 - lyqsp"
+        "🇷🇸 RS 01 - lyqsp",
+        "🇷🇸 RS 02 - lyqsp"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇷🇸 RS 01 - lyqsp"
+        "🇷🇸 RS 01 - lyqsp",
+        "🇷🇸 RS 02 - lyqsp"
       ],
       "url": "https://www.google.com/generate_204"
     },
