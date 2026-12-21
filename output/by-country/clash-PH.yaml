@@ -14,7 +14,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇵🇭 PH 02 - lyqsp
   type: vmess
   server: 217.119.143.10
@@ -28,8 +28,8 @@ proxies:
   servername: ''
 - name: 🇵🇭 PH 03 - lyqsp
   type: vmess
-  server: 217.119.143.8
-  port: 11371
+  server: 217.119.143.10
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -50,15 +50,15 @@ proxies:
   servername: ''
 - name: 🇵🇭 PH 05 - lyqsp
   type: vmess
-  server: 217.119.143.8
-  port: 11371
+  server: 217.119.143.10
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: xmfhlpy.com
 - name: 🇵🇭 PH 06 - lyqsp
   type: vmess
   server: 217.119.143.10
@@ -72,8 +72,19 @@ proxies:
   servername: ''
 - name: 🇵🇭 PH 07 - lyqsp
   type: vmess
-  server: 217.119.143.10
-  port: 1270
+  server: 217.119.143.8
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇵🇭 PH 08 - lyqsp
+  type: vmess
+  server: 217.119.143.8
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -81,17 +92,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇵🇭 PH 08 - lyqsp
-  type: vmess
-  server: 217.119.143.10
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇵🇭 PH 09 - lyqsp
   type: vmess
   server: 217.119.143.10
@@ -107,6 +107,72 @@ proxies:
   type: vmess
   server: 217.119.143.8
   port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇵🇭 PH 11 - lyqsp
+  type: vmess
+  server: 217.119.143.8
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇭 PH 12 - lyqsp
+  type: vmess
+  server: 217.119.143.8
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇭 PH 13 - lyqsp
+  type: vmess
+  server: 217.119.143.10
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇵🇭 PH 14 - lyqsp
+  type: vmess
+  server: 217.119.143.8
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇭 PH 15 - lyqsp
+  type: vmess
+  server: 217.119.143.8
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇵🇭 PH 16 - lyqsp
+  type: vmess
+  server: 217.119.143.10
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -129,6 +195,12 @@ proxy-groups:
   - 🇵🇭 PH 08 - lyqsp
   - 🇵🇭 PH 09 - lyqsp
   - 🇵🇭 PH 10 - lyqsp
+  - 🇵🇭 PH 11 - lyqsp
+  - 🇵🇭 PH 12 - lyqsp
+  - 🇵🇭 PH 13 - lyqsp
+  - 🇵🇭 PH 14 - lyqsp
+  - 🇵🇭 PH 15 - lyqsp
+  - 🇵🇭 PH 16 - lyqsp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -144,5 +216,11 @@ proxy-groups:
   - 🇵🇭 PH 08 - lyqsp
   - 🇵🇭 PH 09 - lyqsp
   - 🇵🇭 PH 10 - lyqsp
+  - 🇵🇭 PH 11 - lyqsp
+  - 🇵🇭 PH 12 - lyqsp
+  - 🇵🇭 PH 13 - lyqsp
+  - 🇵🇭 PH 14 - lyqsp
+  - 🇵🇭 PH 15 - lyqsp
+  - 🇵🇭 PH 16 - lyqsp
 rules:
 - MATCH,PROXIES
