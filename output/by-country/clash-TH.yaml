@@ -5,12 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 TH 01 - lyqsp
-  type: ss
-  server: 158.173.247.130
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 82.110.49.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 82.110.49.17
 - name: 🇹🇭 TH 02 - lyqsp
   type: vmess
   server: 82.110.49.17
@@ -37,58 +41,16 @@ proxies:
   type: vless
   server: aisplay.ais.co.th
   port: 80
-  uuid: 32fd1872-8ab2-44b8-ea16-183924347c12
+  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
   udp: true
   tls: false
   skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /hag
+    path: /ggf
     headers:
-      Host: dqui7e5fwurxg.cloudfront.net
+      Host: dz1wsoabehhmc.cloudfront.net
 - name: 🇹🇭 TH 05 - lyqsp
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /yay
-    headers:
-      Host: d37bawnvqx75hf.cloudfront.net
-- name: 🇹🇭 TH 06 - lyqsp
-  type: ss
-  server: 158.173.247.130
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇹🇭 TH 07 - lyqsp
-  type: vmess
-  server: 158.173.247.130
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇹🇭 TH 08 - lyqsp
-  type: vmess
-  server: 158.173.247.130
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇭 TH 09 - lyqsp
   type: vless
   server: aisplay.ais.co.th
   port: 80
@@ -101,23 +63,10 @@ proxies:
     path: /ggf
     headers:
       Host: dz1wsoabehhmc.cloudfront.net
-- name: 🇹🇭 TH 10 - lyqsp
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /put
-    headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
-- name: 🇹🇭 TH 11 - lyqsp
+- name: 🇹🇭 TH 06 - lyqsp
   type: vmess
-  server: 158.173.247.130
-  port: 11371
+  server: 82.110.49.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -125,7 +74,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇭 TH 12 - lyqsp
+- name: 🇹🇭 TH 07 - lyqsp
   type: vmess
   server: 82.110.49.15
   port: 11371
@@ -136,110 +85,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇭 TH 13 - lyqsp
-  type: vmess
-  server: 82.110.49.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.110.49.17
-- name: 🇹🇭 TH 14 - lyqsp
-  type: vmess
-  server: 82.110.49.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇭 TH 15 - lyqsp
-  type: vmess
-  server: 158.173.247.130
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇹🇭 TH 16 - lyqsp
-  type: vmess
-  server: 82.110.49.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇭 TH 17 - lyqsp
-  type: vmess
-  server: 8.213.195.38
-  port: 31674
-  uuid: 59cb4547-90df-4a42-80a9-f610d15b0323
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /111
-    headers:
-      Host: None
-- name: 🇹🇭 TH 18 - lyqsp
-  type: vmess
-  server: 82.110.49.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇭 TH 19 - lyqsp
-  type: vmess
-  server: 158.173.247.130
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇹🇭 TH 20 - lyqsp
-  type: vmess
-  server: 82.110.49.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 82.110.49.17
-- name: 🇹🇭 TH 21 - lyqsp
-  type: vmess
-  server: 158.173.247.130
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇹🇭 TH 22 - lyqsp
+- name: 🇹🇭 TH 08 - lyqsp
   type: vless
   server: aisplay.ais.co.th
   port: 80
@@ -252,17 +98,54 @@ proxies:
     path: /yay
     headers:
       Host: d37bawnvqx75hf.cloudfront.net
-- name: 🇹🇭 TH 23 - lyqsp
+- name: 🇹🇭 TH 09 - lyqsp
   type: vmess
-  server: 82.110.49.15
-  port: 11371
+  server: 82.110.49.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 82.110.49.17
+- name: 🇹🇭 TH 10 - lyqsp
+  type: vmess
+  server: 82.110.49.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇹🇭 TH 11 - lyqsp
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /put
+    headers:
+      Host: ds6fb3q8fg3nh.cloudfront.net
+- name: 🇹🇭 TH 12 - lyqsp
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 376a3c7f-f765-403d-ab16-b8ff7fed1f1a
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /yay
+    headers:
+      Host: d37bawnvqx75hf.cloudfront.net
 proxy-groups:
 - name: PROXIES
   type: select
@@ -280,17 +163,6 @@ proxy-groups:
   - 🇹🇭 TH 10 - lyqsp
   - 🇹🇭 TH 11 - lyqsp
   - 🇹🇭 TH 12 - lyqsp
-  - 🇹🇭 TH 13 - lyqsp
-  - 🇹🇭 TH 14 - lyqsp
-  - 🇹🇭 TH 15 - lyqsp
-  - 🇹🇭 TH 16 - lyqsp
-  - 🇹🇭 TH 17 - lyqsp
-  - 🇹🇭 TH 18 - lyqsp
-  - 🇹🇭 TH 19 - lyqsp
-  - 🇹🇭 TH 20 - lyqsp
-  - 🇹🇭 TH 21 - lyqsp
-  - 🇹🇭 TH 22 - lyqsp
-  - 🇹🇭 TH 23 - lyqsp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -308,16 +180,5 @@ proxy-groups:
   - 🇹🇭 TH 10 - lyqsp
   - 🇹🇭 TH 11 - lyqsp
   - 🇹🇭 TH 12 - lyqsp
-  - 🇹🇭 TH 13 - lyqsp
-  - 🇹🇭 TH 14 - lyqsp
-  - 🇹🇭 TH 15 - lyqsp
-  - 🇹🇭 TH 16 - lyqsp
-  - 🇹🇭 TH 17 - lyqsp
-  - 🇹🇭 TH 18 - lyqsp
-  - 🇹🇭 TH 19 - lyqsp
-  - 🇹🇭 TH 20 - lyqsp
-  - 🇹🇭 TH 21 - lyqsp
-  - 🇹🇭 TH 22 - lyqsp
-  - 🇹🇭 TH 23 - lyqsp
 rules:
 - MATCH,PROXIES
