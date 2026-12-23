@@ -6,6 +6,17 @@ log-level: info
 proxies:
 - name: 🇷🇸 RS 01 - lyqsp
   type: vmess
+  server: 87.86.210.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇷🇸 RS 02 - lyqsp
+  type: vmess
   server: 87.86.210.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -15,17 +26,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇷🇸 RS 02 - lyqsp
-  type: vmess
-  server: 87.86.210.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 87.86.210.8
 - name: 🇷🇸 RS 03 - lyqsp
   type: ss
   server: 87.86.210.18
@@ -43,10 +43,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇷🇸 RS 05 - lyqsp
   type: vmess
-  server: 87.86.210.17
+  server: 87.86.210.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -54,7 +54,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: 87.86.210.8
 proxy-groups:
 - name: PROXIES
   type: select
