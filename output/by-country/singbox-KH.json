@@ -6,14 +6,20 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇭 KH 01 - lyqsp"
+        "🇰🇭 KH 01 - lyqsp",
+        "🇰🇭 KH 02 - lyqsp",
+        "🇰🇭 KH 03 - lyqsp",
+        "🇰🇭 KH 04 - lyqsp"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇭 KH 01 - lyqsp"
+        "🇰🇭 KH 01 - lyqsp",
+        "🇰🇭 KH 02 - lyqsp",
+        "🇰🇭 KH 03 - lyqsp",
+        "🇰🇭 KH 04 - lyqsp"
       ],
       "url": "https://www.google.com/generate_204"
     },
