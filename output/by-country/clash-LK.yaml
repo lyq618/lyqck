@@ -5,28 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇰 LK 01 - lyqsp
-  type: vmess
-  server: 158.173.246.98
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 95.134.118.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇱🇰 LK 02 - lyqsp
-  type: vmess
-  server: 95.134.118.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇰 LK 03 - lyqsp
   type: vmess
   server: 95.134.118.8
   port: 1270
@@ -37,9 +22,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇱🇰 LK 04 - lyqsp
+- name: 🇱🇰 LK 03 - lyqsp
   type: vmess
-  server: 158.173.246.98
+  server: 95.134.118.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -48,6 +33,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇱🇰 LK 04 - lyqsp
+  type: vmess
+  server: 95.134.118.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 95.134.118.8
 - name: 🇱🇰 LK 05 - lyqsp
   type: vmess
   server: 95.134.118.15
@@ -60,8 +56,15 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇱🇰 LK 06 - lyqsp
+  type: ss
+  server: 95.134.118.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇱🇰 LK 07 - lyqsp
   type: vmess
-  server: 95.134.118.6
+  server: 158.173.246.98
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -70,17 +73,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇱🇰 LK 07 - lyqsp
-  type: vmess
-  server: 95.134.118.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇱🇰 LK 08 - lyqsp
   type: vmess
   server: 158.173.246.98
@@ -94,7 +86,7 @@ proxies:
   servername: ''
 - name: 🇱🇰 LK 09 - lyqsp
   type: vmess
-  server: 95.134.118.15
+  server: 95.134.118.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -104,13 +96,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇱🇰 LK 10 - lyqsp
-  type: ss
-  server: 95.134.118.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇱🇰 LK 11 - lyqsp
   type: vmess
   server: 158.173.246.98
   port: 11371
@@ -121,18 +106,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇱🇰 LK 12 - lyqsp
-  type: vmess
-  server: 95.134.118.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇰 LK 13 - lyqsp
+- name: 🇱🇰 LK 11 - lyqsp
   type: vmess
   server: 95.134.118.8
   port: 1270
@@ -143,6 +117,28 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇱🇰 LK 12 - lyqsp
+  type: vmess
+  server: 95.134.118.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇱🇰 LK 13 - lyqsp
+  type: vmess
+  server: 95.134.118.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 - name: 🇱🇰 LK 14 - lyqsp
   type: vmess
   server: 95.134.118.8
@@ -153,19 +149,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: xmfhlpy.com
 - name: 🇱🇰 LK 15 - lyqsp
-  type: vmess
-  server: 95.134.118.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇱🇰 LK 16 - lyqsp
   type: vmess
   server: 95.134.118.8
   port: 1270
@@ -175,10 +160,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 95.134.118.8
-- name: 🇱🇰 LK 17 - lyqsp
+  servername: ''
+- name: 🇱🇰 LK 16 - lyqsp
   type: vmess
-  server: 95.134.118.6
+  server: 95.134.118.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -186,15 +171,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇱🇰 LK 18 - lyqsp
-  type: ss
-  server: 95.134.118.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  servername: xmfhlpy.com
+- name: 🇱🇰 LK 17 - lyqsp
+  type: vmess
+  server: 95.134.118.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-- name: 🇱🇰 LK 19 - lyqsp
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇱🇰 LK 18 - lyqsp
   type: vmess
   server: 95.134.118.8
   port: 1270
@@ -205,10 +194,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇱🇰 LK 20 - lyqsp
+- name: 🇱🇰 LK 19 - lyqsp
   type: vmess
-  server: 95.134.118.8
-  port: 1270
+  server: 95.134.118.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -240,7 +229,6 @@ proxy-groups:
   - 🇱🇰 LK 17 - lyqsp
   - 🇱🇰 LK 18 - lyqsp
   - 🇱🇰 LK 19 - lyqsp
-  - 🇱🇰 LK 20 - lyqsp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -265,6 +253,5 @@ proxy-groups:
   - 🇱🇰 LK 17 - lyqsp
   - 🇱🇰 LK 18 - lyqsp
   - 🇱🇰 LK 19 - lyqsp
-  - 🇱🇰 LK 20 - lyqsp
 rules:
 - MATCH,PROXIES
