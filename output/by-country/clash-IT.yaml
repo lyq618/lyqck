@@ -5,16 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇹 意大利 (Italy) 01 - lyqsp
-  type: vmess
-  server: 202.50.253.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 185.164.175.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇮🇹 意大利 (Italy) 02 - lyqsp
   type: ss
   server: 202.50.253.101
@@ -24,43 +20,14 @@ proxies:
   udp: true
 - name: 🇮🇹 意大利 (Italy) 03 - lyqsp
   type: ss
-  server: 57.131.27.21
-  port: 8388
-  cipher: aes-256-gcm
-  password: itzvpn@321
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 04 - lyqsp
-  type: vmess
-  server: 202.50.253.123
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇹 意大利 (Italy) 05 - lyqsp
-  type: vmess
-  server: 185.164.175.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 185.164.175.114
-- name: 🇮🇹 意大利 (Italy) 06 - lyqsp
-  type: ss
   server: 202.50.253.119
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇹 意大利 (Italy) 07 - lyqsp
+- name: 🇮🇹 意大利 (Italy) 04 - lyqsp
   type: vmess
-  server: 185.164.175.6
+  server: 202.50.253.42
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -68,10 +35,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇮🇹 意大利 (Italy) 08 - lyqsp
+  servername: 202.50.253.42
+- name: 🇮🇹 意大利 (Italy) 05 - lyqsp
   type: vmess
-  server: 185.164.175.26
+  server: 81.22.36.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -79,26 +46,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇮🇹 意大利 (Italy) 09 - lyqsp
-  type: vmess
-  server: 202.50.253.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇮🇹 意大利 (Italy) 10 - lyqsp
-  type: ss
-  server: 202.50.253.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 11 - lyqsp
+  servername: ''
+- name: 🇮🇹 意大利 (Italy) 06 - lyqsp
   type: vmess
   server: 202.50.253.42
   port: 11371
@@ -109,155 +58,21 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇮🇹 意大利 (Italy) 12 - lyqsp
-  type: vmess
-  server: 202.50.253.96
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 202.50.253.96
-- name: 🇮🇹 意大利 (Italy) 13 - lyqsp
-  type: ss
-  server: 202.50.253.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 14 - lyqsp
-  type: vmess
-  server: 202.50.253.96
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 202.50.253.96
-- name: 🇮🇹 意大利 (Italy) 15 - lyqsp
-  type: ss
-  server: 202.50.253.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 16 - lyqsp
-  type: vmess
-  server: 202.50.253.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 202.50.253.69
-- name: 🇮🇹 意大利 (Italy) 17 - lyqsp
-  type: vmess
-  server: 81.22.36.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇹 意大利 (Italy) 18 - lyqsp
-  type: ss
-  server: 202.50.253.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 19 - lyqsp
-  type: vmess
-  server: 185.164.175.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 185.164.175.114
-- name: 🇮🇹 意大利 (Italy) 20 - lyqsp
-  type: vmess
-  server: 185.164.175.151
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇹 意大利 (Italy) 21 - lyqsp
-  type: vmess
-  server: 202.50.253.96
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇹 意大利 (Italy) 22 - lyqsp
+- name: 🇮🇹 意大利 (Italy) 07 - lyqsp
   type: ss
   server: 202.50.253.36
   port: 2999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇹 意大利 (Italy) 23 - lyqsp
+- name: 🇮🇹 意大利 (Italy) 08 - lyqsp
   type: ss
-  server: 81.22.36.18
-  port: 19999
+  server: 57.131.27.21
+  port: 8388
   cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  password: itzvpn@321
   udp: true
-- name: 🇮🇹 意大利 (Italy) 24 - lyqsp
-  type: ss
-  server: 202.50.253.27
-  port: 2999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 25 - lyqsp
-  type: vmess
-  server: 81.22.36.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇮🇹 意大利 (Italy) 26 - lyqsp
-  type: vmess
-  server: 185.164.175.89
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇮🇹 意大利 (Italy) 27 - lyqsp
-  type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 28 - lyqsp
+- name: 🇮🇹 意大利 (Italy) 09 - lyqsp
   type: vmess
   server: 185.164.175.153
   port: 1270
@@ -268,7 +83,65 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 185.164.175.153
-- name: 🇮🇹 意大利 (Italy) 29 - lyqsp
+- name: 🇮🇹 意大利 (Italy) 10 - lyqsp
+  type: vmess
+  server: 202.50.253.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇮🇹 意大利 (Italy) 11 - lyqsp
+  type: ss
+  server: 202.50.253.18
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 12 - lyqsp
+  type: vmess
+  server: 202.50.253.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇹 意大利 (Italy) 13 - lyqsp
+  type: vmess
+  server: 185.164.175.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 185.164.175.114
+- name: 🇮🇹 意大利 (Italy) 14 - lyqsp
+  type: ss
+  server: 202.50.253.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 15 - lyqsp
+  type: vmess
+  server: 149.22.91.238
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇹 意大利 (Italy) 16 - lyqsp
   type: vmess
   server: 81.22.36.8
   port: 1270
@@ -279,9 +152,95 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇹 意大利 (Italy) 30 - lyqsp
+- name: 🇮🇹 意大利 (Italy) 17 - lyqsp
+  type: ss
+  server: 202.50.253.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 18 - lyqsp
+  type: ss
+  server: 202.50.253.20
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 19 - lyqsp
+  type: ss
+  server: 202.50.253.9
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 20 - lyqsp
   type: vmess
-  server: 81.22.36.6
+  server: 81.22.36.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇹 意大利 (Italy) 21 - lyqsp
+  type: ss
+  server: 202.50.253.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 22 - lyqsp
+  type: ss
+  server: 202.50.253.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 23 - lyqsp
+  type: vmess
+  server: 185.164.175.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 185.164.175.114
+- name: 🇮🇹 意大利 (Italy) 24 - lyqsp
+  type: ss
+  server: 202.50.253.137
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 25 - lyqsp
+  type: vmess
+  server: 202.50.253.96
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇮🇹 意大利 (Italy) 26 - lyqsp
+  type: vmess
+  server: 202.50.253.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 202.50.253.69
+- name: 🇮🇹 意大利 (Italy) 27 - lyqsp
+  type: vmess
+  server: 185.164.175.151
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -290,7 +249,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇹 意大利 (Italy) 31 - lyqsp
+- name: 🇮🇹 意大利 (Italy) 28 - lyqsp
   type: vmess
   server: 185.164.175.78
   port: 11371
@@ -301,6 +260,27 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
+- name: 🇮🇹 意大利 (Italy) 29 - lyqsp
+  type: ss
+  server: 202.50.253.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 30 - lyqsp
+  type: ss
+  server: 202.50.253.144
+  port: 2999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇹 意大利 (Italy) 31 - lyqsp
+  type: ss
+  server: 202.50.253.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇮🇹 意大利 (Italy) 32 - lyqsp
   type: vmess
   server: 202.50.253.69
@@ -314,54 +294,15 @@ proxies:
   servername: 202.50.253.69
 - name: 🇮🇹 意大利 (Italy) 33 - lyqsp
   type: ss
-  server: 202.50.253.144
-  port: 2999
+  server: 81.22.36.18
+  port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇮🇹 意大利 (Italy) 34 - lyqsp
   type: vmess
-  server: 185.164.175.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇮🇹 意大利 (Italy) 35 - lyqsp
-  type: ss
-  server: 202.50.253.9
-  port: 2999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 36 - lyqsp
-  type: ss
-  server: 202.50.253.18
-  port: 2999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 37 - lyqsp
-  type: ss
-  server: 202.50.253.45
-  port: 2999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 38 - lyqsp
-  type: ss
-  server: 202.50.253.54
-  port: 2999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇹 意大利 (Italy) 39 - lyqsp
-  type: vmess
-  server: 149.22.91.238
-  port: 1270
+  server: 81.22.36.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -369,27 +310,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇹 意大利 (Italy) 40 - lyqsp
-  type: vmess
-  server: 202.50.253.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇮🇹 意大利 (Italy) 41 - lyqsp
+- name: 🇮🇹 意大利 (Italy) 35 - lyqsp
   type: ss
-  server: 202.50.253.54
+  server: 202.50.253.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇮🇹 意大利 (Italy) 42 - lyqsp
+- name: 🇮🇹 意大利 (Italy) 36 - lyqsp
   type: vmess
-  server: 185.164.175.69
+  server: 202.50.253.96
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -397,10 +327,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇮🇹 意大利 (Italy) 43 - lyqsp
+  servername: 202.50.253.96
+- name: 🇮🇹 意大利 (Italy) 37 - lyqsp
   type: ss
-  server: 185.164.175.81
+  server: 202.50.253.128
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -447,12 +377,6 @@ proxy-groups:
   - 🇮🇹 意大利 (Italy) 35 - lyqsp
   - 🇮🇹 意大利 (Italy) 36 - lyqsp
   - 🇮🇹 意大利 (Italy) 37 - lyqsp
-  - 🇮🇹 意大利 (Italy) 38 - lyqsp
-  - 🇮🇹 意大利 (Italy) 39 - lyqsp
-  - 🇮🇹 意大利 (Italy) 40 - lyqsp
-  - 🇮🇹 意大利 (Italy) 41 - lyqsp
-  - 🇮🇹 意大利 (Italy) 42 - lyqsp
-  - 🇮🇹 意大利 (Italy) 43 - lyqsp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -495,11 +419,5 @@ proxy-groups:
   - 🇮🇹 意大利 (Italy) 35 - lyqsp
   - 🇮🇹 意大利 (Italy) 36 - lyqsp
   - 🇮🇹 意大利 (Italy) 37 - lyqsp
-  - 🇮🇹 意大利 (Italy) 38 - lyqsp
-  - 🇮🇹 意大利 (Italy) 39 - lyqsp
-  - 🇮🇹 意大利 (Italy) 40 - lyqsp
-  - 🇮🇹 意大利 (Italy) 41 - lyqsp
-  - 🇮🇹 意大利 (Italy) 42 - lyqsp
-  - 🇮🇹 意大利 (Italy) 43 - lyqsp
 rules:
 - MATCH,PROXIES

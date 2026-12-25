@@ -5,17 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇲🇽 MX 01 - lyqsp
-  type: vmess
-  server: 151.242.20.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 151.242.20.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇲🇽 MX 02 - lyqsp
+  type: ss
+  server: 151.242.20.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇲🇽 MX 03 - lyqsp
   type: vmess
   server: 151.242.20.8
   port: 1270
@@ -26,45 +29,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇲🇽 MX 03 - lyqsp
-  type: ss
-  server: 151.242.20.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇲🇽 MX 04 - lyqsp
-  type: vmess
-  server: 151.242.20.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇲🇽 MX 05 - lyqsp
-  type: vmess
-  server: 151.242.20.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇲🇽 MX 06 - lyqsp
   type: ss
   server: 151.242.20.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇲🇽 MX 07 - lyqsp
+- name: 🇲🇽 MX 05 - lyqsp
   type: vmess
-  server: 151.242.20.33
+  server: 151.242.20.24
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -73,32 +47,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇲🇽 MX 08 - lyqsp
-  type: vmess
-  server: 151.242.20.35
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇲🇽 MX 09 - lyqsp
-  type: ss
-  server: 151.242.20.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇽 MX 10 - lyqsp
-  type: ss
-  server: 151.242.20.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇲🇽 MX 11 - lyqsp
+- name: 🇲🇽 MX 06 - lyqsp
   type: vmess
   server: 151.242.20.6
   port: 11371
@@ -108,51 +57,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇲🇽 MX 12 - lyqsp
-  type: vmess
-  server: 151.242.20.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
   servername: ''
-- name: 🇲🇽 MX 13 - lyqsp
-  type: vmess
-  server: 151.242.20.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇲🇽 MX 14 - lyqsp
-  type: vmess
-  server: 151.242.20.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇲🇽 MX 15 - lyqsp
-  type: vmess
-  server: 151.242.20.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.242.20.8
 proxy-groups:
 - name: PROXIES
   type: select
@@ -164,15 +69,6 @@ proxy-groups:
   - 🇲🇽 MX 04 - lyqsp
   - 🇲🇽 MX 05 - lyqsp
   - 🇲🇽 MX 06 - lyqsp
-  - 🇲🇽 MX 07 - lyqsp
-  - 🇲🇽 MX 08 - lyqsp
-  - 🇲🇽 MX 09 - lyqsp
-  - 🇲🇽 MX 10 - lyqsp
-  - 🇲🇽 MX 11 - lyqsp
-  - 🇲🇽 MX 12 - lyqsp
-  - 🇲🇽 MX 13 - lyqsp
-  - 🇲🇽 MX 14 - lyqsp
-  - 🇲🇽 MX 15 - lyqsp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -184,14 +80,5 @@ proxy-groups:
   - 🇲🇽 MX 04 - lyqsp
   - 🇲🇽 MX 05 - lyqsp
   - 🇲🇽 MX 06 - lyqsp
-  - 🇲🇽 MX 07 - lyqsp
-  - 🇲🇽 MX 08 - lyqsp
-  - 🇲🇽 MX 09 - lyqsp
-  - 🇲🇽 MX 10 - lyqsp
-  - 🇲🇽 MX 11 - lyqsp
-  - 🇲🇽 MX 12 - lyqsp
-  - 🇲🇽 MX 13 - lyqsp
-  - 🇲🇽 MX 14 - lyqsp
-  - 🇲🇽 MX 15 - lyqsp
 rules:
 - MATCH,PROXIES
