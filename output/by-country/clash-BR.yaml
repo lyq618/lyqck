@@ -5,24 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇷 BR 01 - lyqsp
-  type: ss
-  server: 151.244.213.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 02 - lyqsp
-  type: vmess
-  server: 151.244.213.42
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.42
-- name: 🇧🇷 BR 03 - lyqsp
   type: vmess
   server: 151.244.213.35
   port: 1270
@@ -32,35 +14,17 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.244.213.35
-- name: 🇧🇷 BR 04 - lyqsp
+  servername: ''
+- name: 🇧🇷 BR 02 - lyqsp
   type: ss
-  server: 151.244.213.9
+  server: 151.244.213.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇧🇷 BR 05 - lyqsp
-  type: ss
-  server: 151.244.213.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 06 - lyqsp
+- name: 🇧🇷 BR 03 - lyqsp
   type: vmess
-  server: 151.244.213.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.26
-- name: 🇧🇷 BR 07 - lyqsp
-  type: vmess
-  server: 151.244.213.60
+  server: 151.244.213.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -68,8 +32,26 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.244.213.60
-- name: 🇧🇷 BR 08 - lyqsp
+  servername: ''
+- name: 🇧🇷 BR 04 - lyqsp
+  type: vmess
+  server: 151.244.213.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.6
+- name: 🇧🇷 BR 05 - lyqsp
+  type: ss
+  server: 151.244.213.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 06 - lyqsp
   type: vmess
   server: 151.244.213.51
   port: 11371
@@ -80,13 +62,39 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇧🇷 BR 09 - lyqsp
-  type: ss
-  server: 151.244.213.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇧🇷 BR 07 - lyqsp
+  type: vmess
+  server: 151.244.213.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.53
+- name: 🇧🇷 BR 08 - lyqsp
+  type: vmess
+  server: 151.244.213.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.35
+- name: 🇧🇷 BR 09 - lyqsp
+  type: vmess
+  server: 151.244.213.62
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇧🇷 BR 10 - lyqsp
   type: vmess
   server: 151.244.213.53
@@ -99,31 +107,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇧🇷 BR 11 - lyqsp
-  type: ss
-  server: 151.244.213.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 12 - lyqsp
-  type: ss
-  server: 151.244.213.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 13 - lyqsp
-  type: vmess
-  server: 151.244.213.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.26
-- name: 🇧🇷 BR 14 - lyqsp
   type: vmess
   server: 151.244.213.33
   port: 11371
@@ -134,9 +117,20 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 151.244.213.33
-- name: 🇧🇷 BR 15 - lyqsp
+- name: 🇧🇷 BR 12 - lyqsp
   type: vmess
-  server: 151.244.213.51
+  server: 151.244.213.53
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.53
+- name: 🇧🇷 BR 13 - lyqsp
+  type: vmess
+  server: 151.244.213.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -144,11 +138,29 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.244.213.51
+  servername: 151.244.213.6
+- name: 🇧🇷 BR 14 - lyqsp
+  type: ss
+  server: 151.244.213.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 15 - lyqsp
+  type: vmess
+  server: 151.244.213.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.24
 - name: 🇧🇷 BR 16 - lyqsp
   type: vmess
-  server: 151.244.213.35
-  port: 1270
+  server: 151.244.213.33
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -158,6 +170,35 @@ proxies:
   servername: ''
 - name: 🇧🇷 BR 17 - lyqsp
   type: vmess
+  server: 151.244.213.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇧🇷 BR 18 - lyqsp
+  type: vmess
+  server: 151.244.213.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 151.244.213.24
+- name: 🇧🇷 BR 19 - lyqsp
+  type: ss
+  server: 151.244.213.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 20 - lyqsp
+  type: vmess
   server: 151.244.213.42
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -166,36 +207,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 151.244.213.42
-- name: 🇧🇷 BR 18 - lyqsp
-  type: ss
-  server: 151.244.213.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇧🇷 BR 19 - lyqsp
-  type: vmess
-  server: 151.244.213.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.33
-- name: 🇧🇷 BR 20 - lyqsp
-  type: vmess
-  server: 151.244.213.51
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.51
+  servername: ''
 - name: 🇧🇷 BR 21 - lyqsp
   type: vmess
   server: 151.244.213.24
@@ -208,28 +220,27 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇧🇷 BR 22 - lyqsp
-  type: vmess
-  server: 151.244.213.60
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 151.244.213.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 151.244.213.60
 - name: 🇧🇷 BR 23 - lyqsp
-  type: vmess
-  server: 151.244.213.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 151.244.213.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇧🇷 BR 24 - lyqsp
+  type: ss
+  server: 151.244.213.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 25 - lyqsp
   type: vmess
   server: 151.244.213.33
   port: 11371
@@ -239,19 +250,15 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇧🇷 BR 25 - lyqsp
-  type: vmess
-  server: 103.14.27.207
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
+  servername: 151.244.213.33
 - name: 🇧🇷 BR 26 - lyqsp
+  type: ss
+  server: 151.244.213.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇧🇷 BR 27 - lyqsp
   type: ss
   server: 103.14.27.239
   port: 19999
@@ -289,6 +296,7 @@ proxy-groups:
   - 🇧🇷 BR 24 - lyqsp
   - 🇧🇷 BR 25 - lyqsp
   - 🇧🇷 BR 26 - lyqsp
+  - 🇧🇷 BR 27 - lyqsp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -320,5 +328,6 @@ proxy-groups:
   - 🇧🇷 BR 24 - lyqsp
   - 🇧🇷 BR 25 - lyqsp
   - 🇧🇷 BR 26 - lyqsp
+  - 🇧🇷 BR 27 - lyqsp
 rules:
 - MATCH,PROXIES
