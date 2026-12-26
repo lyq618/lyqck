@@ -17,29 +17,7 @@ proxies:
   servername: ''
 - name: 🇮🇳 印度 (India) 02 - lyqsp
   type: vmess
-  server: 152.67.8.205
-  port: 80
-  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: ''
-- name: 🇮🇳 印度 (India) 03 - lyqsp
-  type: ss
-  server: 155.117.141.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇳 印度 (India) 04 - lyqsp
-  type: vmess
-  server: 155.117.141.8
+  server: 155.117.141.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -47,15 +25,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇮🇳 印度 (India) 05 - lyqsp
-  type: ss
-  server: 155.117.141.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇮🇳 印度 (India) 06 - lyqsp
+  servername: 155.117.141.17
+- name: 🇮🇳 印度 (India) 03 - lyqsp
   type: vmess
   server: 155.117.141.6
   port: 11371
@@ -66,7 +37,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇳 印度 (India) 07 - lyqsp
+- name: 🇮🇳 印度 (India) 04 - lyqsp
   type: vmess
   server: 155.117.141.15
   port: 11371
@@ -76,8 +47,48 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  servername: ''
+- name: 🇮🇳 印度 (India) 05 - lyqsp
+  type: vmess
+  server: 155.117.141.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇳 印度 (India) 06 - lyqsp
+  type: vmess
+  server: 155.117.141.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇮🇳 印度 (India) 07 - lyqsp
+  type: vmess
+  server: 155.117.141.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 155.117.141.6
 - name: 🇮🇳 印度 (India) 08 - lyqsp
+  type: ss
+  server: 155.117.141.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇮🇳 印度 (India) 09 - lyqsp
   type: vmess
   server: 155.117.141.17
   port: 1270
@@ -88,21 +99,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇮🇳 印度 (India) 09 - lyqsp
-  type: vmess
-  server: 155.117.141.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇮🇳 印度 (India) 10 - lyqsp
   type: vmess
-  server: 155.117.141.8
-  port: 1270
+  server: 155.117.141.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -112,8 +112,8 @@ proxies:
   servername: ''
 - name: 🇮🇳 印度 (India) 11 - lyqsp
   type: vmess
-  server: 155.117.141.17
-  port: 1270
+  server: 155.117.141.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -123,7 +123,7 @@ proxies:
   servername: ''
 - name: 🇮🇳 印度 (India) 12 - lyqsp
   type: vmess
-  server: 155.117.141.8
+  server: 155.117.141.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -145,29 +145,7 @@ proxies:
   servername: 155.117.141.8
 - name: 🇮🇳 印度 (India) 14 - lyqsp
   type: vmess
-  server: 155.117.141.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-- name: 🇮🇳 印度 (India) 15 - lyqsp
-  type: vmess
-  server: 155.117.141.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 155.117.141.6
-- name: 🇮🇳 印度 (India) 16 - lyqsp
-  type: vmess
-  server: 155.117.141.8
+  server: 155.117.141.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -195,8 +173,6 @@ proxy-groups:
   - 🇮🇳 印度 (India) 12 - lyqsp
   - 🇮🇳 印度 (India) 13 - lyqsp
   - 🇮🇳 印度 (India) 14 - lyqsp
-  - 🇮🇳 印度 (India) 15 - lyqsp
-  - 🇮🇳 印度 (India) 16 - lyqsp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -216,7 +192,5 @@ proxy-groups:
   - 🇮🇳 印度 (India) 12 - lyqsp
   - 🇮🇳 印度 (India) 13 - lyqsp
   - 🇮🇳 印度 (India) 14 - lyqsp
-  - 🇮🇳 印度 (India) 15 - lyqsp
-  - 🇮🇳 印度 (India) 16 - lyqsp
 rules:
 - MATCH,PROXIES
