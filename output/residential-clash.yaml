@@ -4,7 +4,16 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇯🇵 日本 (Japan) 01 (家宽) - lyqsp
+- name: 🇺🇸 美国 (United States) 01 (家宽) - lyqsp
+  type: vless
+  server: 2.27.243.120
+  port: 443
+  uuid: 05b8bddf-ff28-4504-b12a-33df21f52319
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: germanyhetz.onlineblog.ir
+- name: 🇯🇵 日本 (Japan) 02 (家宽) - lyqsp
   type: vmess
   server: 126.25.69.241
   port: 2082
@@ -19,37 +28,35 @@ proxies:
     path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
     headers:
       Host: www.bing.com
-- name: 🇻🇳 VN 02 (家宽) - lyqsp
-  type: ss
-  server: 171.244.3.5
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国 (United States) 03 (家宽) - lyqsp
+- name: 🇳🇱 荷兰 (Netherlands) 03 (家宽) - lyqsp
   type: vless
-  server: 2.27.243.120
+  server: 162.159.153.4
   port: 443
-  uuid: 05b8bddf-ff28-4504-b12a-33df21f52319
+  uuid: f2a73750-3087-48ff-a763-1348c15dce68
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: germanyhetz.onlineblog.ir
+  servername: rAyAn-007.mAxImA.DpDnS.OrG
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: rAyAn-007.mAxImA.DpDnS.OrG
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇯🇵 日本 (Japan) 01 (家宽) - lyqsp
-  - 🇻🇳 VN 02 (家宽) - lyqsp
-  - 🇺🇸 美国 (United States) 03 (家宽) - lyqsp
+  - 🇺🇸 美国 (United States) 01 (家宽) - lyqsp
+  - 🇯🇵 日本 (Japan) 02 (家宽) - lyqsp
+  - 🇳🇱 荷兰 (Netherlands) 03 (家宽) - lyqsp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇯🇵 日本 (Japan) 01 (家宽) - lyqsp
-  - 🇻🇳 VN 02 (家宽) - lyqsp
-  - 🇺🇸 美国 (United States) 03 (家宽) - lyqsp
+  - 🇺🇸 美国 (United States) 01 (家宽) - lyqsp
+  - 🇯🇵 日本 (Japan) 02 (家宽) - lyqsp
+  - 🇳🇱 荷兰 (Netherlands) 03 (家宽) - lyqsp
 rules:
 - MATCH,PROXIES
