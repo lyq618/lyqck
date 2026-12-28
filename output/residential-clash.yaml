@@ -4,14 +4,7 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇱🇺 LU 01 (家宽) - lyqsp
-  type: ss
-  server: 92.223.88.176
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 美国 (United States) 02 (家宽) - lyqsp
+- name: 🇺🇸 美国 (United States) 01 (家宽) - lyqsp
   type: vless
   server: 2.27.243.120
   port: 443
@@ -20,9 +13,24 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: germanyhetz.onlineblog.ir
-- name: 🇻🇳 VN 03 (家宽) - lyqsp
+- name: 🇯🇵 日本 (Japan) 02 (家宽) - lyqsp
+  type: vmess
+  server: 126.25.69.241
+  port: 2082
+  uuid: 3b819471-cb38-41a8-ad11-81325bc16ee3
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /3b819471-cb38-41a8-ad11-81325bc16ee3-vm
+    headers:
+      Host: ''
+- name: 🇱🇺 LU 03 (家宽) - lyqsp
   type: ss
-  server: 171.244.3.5
+  server: 92.223.88.176
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -32,16 +40,16 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇱🇺 LU 01 (家宽) - lyqsp
-  - 🇺🇸 美国 (United States) 02 (家宽) - lyqsp
-  - 🇻🇳 VN 03 (家宽) - lyqsp
+  - 🇺🇸 美国 (United States) 01 (家宽) - lyqsp
+  - 🇯🇵 日本 (Japan) 02 (家宽) - lyqsp
+  - 🇱🇺 LU 03 (家宽) - lyqsp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇱🇺 LU 01 (家宽) - lyqsp
-  - 🇺🇸 美国 (United States) 02 (家宽) - lyqsp
-  - 🇻🇳 VN 03 (家宽) - lyqsp
+  - 🇺🇸 美国 (United States) 01 (家宽) - lyqsp
+  - 🇯🇵 日本 (Japan) 02 (家宽) - lyqsp
+  - 🇱🇺 LU 03 (家宽) - lyqsp
 rules:
 - MATCH,PROXIES
