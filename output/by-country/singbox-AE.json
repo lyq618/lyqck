@@ -6,14 +6,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇦🇪 阿联酋 (UAE) 01 - lyqsp"
+        "🇦🇪 阿联酋 (UAE) 01 - lyqsp",
+        "🇦🇪 阿联酋 (UAE) 02 - lyqsp"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇦🇪 阿联酋 (UAE) 01 - lyqsp"
+        "🇦🇪 阿联酋 (UAE) 01 - lyqsp",
+        "🇦🇪 阿联酋 (UAE) 02 - lyqsp"
       ],
       "url": "https://www.google.com/generate_204"
     },
