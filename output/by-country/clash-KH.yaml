@@ -5,19 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇭 KH 01 - lyqsp
-  type: vmess
-  server: 164.37.216.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 164.37.216.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇰🇭 KH 02 - lyqsp
   type: vmess
-  server: 164.37.216.17
+  server: 164.37.216.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -39,8 +35,8 @@ proxies:
   servername: ''
 - name: 🇰🇭 KH 04 - lyqsp
   type: vmess
-  server: 164.37.216.15
-  port: 11371
+  server: 164.37.216.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -50,7 +46,7 @@ proxies:
   servername: ''
 - name: 🇰🇭 KH 05 - lyqsp
   type: vmess
-  server: 164.37.216.8
+  server: 164.37.216.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -71,33 +67,8 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇰🇭 KH 07 - lyqsp
-  type: ss
-  server: 164.37.216.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇰🇭 KH 08 - lyqsp
   type: vmess
   server: 164.37.216.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 164.37.216.17
-- name: 🇰🇭 KH 09 - lyqsp
-  type: ss
-  server: 164.37.216.9
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇰🇭 KH 10 - lyqsp
-  type: vmess
-  server: 164.37.216.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -106,9 +77,16 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇰🇭 KH 11 - lyqsp
+- name: 🇰🇭 KH 08 - lyqsp
+  type: ss
+  server: 164.37.216.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇰🇭 KH 09 - lyqsp
   type: vmess
-  server: 164.37.216.17
+  server: 164.37.216.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -131,8 +109,6 @@ proxy-groups:
   - 🇰🇭 KH 07 - lyqsp
   - 🇰🇭 KH 08 - lyqsp
   - 🇰🇭 KH 09 - lyqsp
-  - 🇰🇭 KH 10 - lyqsp
-  - 🇰🇭 KH 11 - lyqsp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -147,7 +123,5 @@ proxy-groups:
   - 🇰🇭 KH 07 - lyqsp
   - 🇰🇭 KH 08 - lyqsp
   - 🇰🇭 KH 09 - lyqsp
-  - 🇰🇭 KH 10 - lyqsp
-  - 🇰🇭 KH 11 - lyqsp
 rules:
 - MATCH,PROXIES
