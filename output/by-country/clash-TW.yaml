@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇹🇼 中国台湾 (Taiwan) 01 - lyqsp
   type: vmess
-  server: 136.176.200.17
-  port: 1270
+  server: 136.176.200.15
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -35,7 +35,7 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 04 - lyqsp
   type: vmess
-  server: 136.176.200.15
+  server: 136.176.200.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -46,19 +46,19 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 05 - lyqsp
   type: vmess
-  server: 136.176.200.8
-  port: 1270
+  server: 136.176.200.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: None
 - name: 🇹🇼 中国台湾 (Taiwan) 06 - lyqsp
   type: vmess
-  server: 136.176.200.15
-  port: 11371
+  server: 136.176.200.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -68,8 +68,8 @@ proxies:
   servername: xmfhlpy.com
 - name: 🇹🇼 中国台湾 (Taiwan) 07 - lyqsp
   type: vmess
-  server: 136.176.200.15
-  port: 11371
+  server: 136.176.200.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -101,8 +101,8 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 10 - lyqsp
   type: vmess
-  server: 136.176.200.17
-  port: 1270
+  server: 136.176.200.6
+  port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -123,19 +123,19 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 12 - lyqsp
   type: vmess
-  server: 136.176.200.6
-  port: 11371
+  server: 136.176.200.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 13 - lyqsp
   type: vmess
-  server: 136.176.200.6
-  port: 11371
+  server: 136.176.200.17
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -145,7 +145,18 @@ proxies:
   servername: ''
 - name: 🇹🇼 中国台湾 (Taiwan) 14 - lyqsp
   type: vmess
-  server: 136.176.200.6
+  server: 136.176.200.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇹🇼 中国台湾 (Taiwan) 15 - lyqsp
+  type: vmess
+  server: 136.176.200.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -173,6 +184,7 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 12 - lyqsp
   - 🇹🇼 中国台湾 (Taiwan) 13 - lyqsp
   - 🇹🇼 中国台湾 (Taiwan) 14 - lyqsp
+  - 🇹🇼 中国台湾 (Taiwan) 15 - lyqsp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -192,5 +204,6 @@ proxy-groups:
   - 🇹🇼 中国台湾 (Taiwan) 12 - lyqsp
   - 🇹🇼 中国台湾 (Taiwan) 13 - lyqsp
   - 🇹🇼 中国台湾 (Taiwan) 14 - lyqsp
+  - 🇹🇼 中国台湾 (Taiwan) 15 - lyqsp
 rules:
 - MATCH,PROXIES
