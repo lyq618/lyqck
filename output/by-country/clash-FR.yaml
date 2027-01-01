@@ -6,42 +6,14 @@ log-level: info
 proxies:
 - name: 🇫🇷 法国 (France) 01 - lyqsp
   type: ss
-  server: 46.105.222.156
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 02 - lyqsp
-  type: vless
-  server: 15.224.250.59
-  port: 443
-  uuid: 7122b26b-d44f-4013-84c7-be94e324dea7
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws96-2b5b.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=t3btdn8ivej77va5rf87uvm7zrp8vs5k42tdprssm14wd0qv7uvfanc21pkcc17m
-    headers:
-      Host: 15.224.250.59
-- name: 🇫🇷 法国 (France) 03 - lyqsp
-  type: ss
   server: 178.92.58.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 04 - lyqsp
-  type: ss
-  server: 23.162.152.214
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 05 - lyqsp
+- name: 🇫🇷 法国 (France) 02 - lyqsp
   type: vmess
-  server: 172.99.189.239
+  server: 46.105.222.153
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -49,58 +21,33 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 06 - lyqsp
-  type: ss
-  server: 172.99.189.79
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 07 - lyqsp
-  type: vless
-  server: 15.224.250.59
-  port: 443
-  uuid: 7122b26b-d44f-4013-84c7-be94e324dea7
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: aws96-2b5b.ir-learn.com
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=t3btdn8ivej77va5rf87uvm7zrp8vs5k42tdprssm14wd0qv7uvfanc21pkcc17m
-    headers:
-      Host: 15.224.250.59
-- name: 🇫🇷 法国 (France) 08 - lyqsp
-  type: vmess
-  server: 46.105.222.156
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 46.105.222.156
-- name: 🇫🇷 法国 (France) 09 - lyqsp
+  servername: 46.105.222.153
+- name: 🇫🇷 法国 (France) 03 - lyqsp
   type: ss
   server: 23.162.152.191
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 10 - lyqsp
+- name: 🇫🇷 法国 (France) 04 - lyqsp
   type: vmess
-  server: 23.162.152.123
-  port: 11371
+  server: 178.92.58.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 11 - lyqsp
+  servername: None
+- name: 🇫🇷 法国 (France) 05 - lyqsp
+  type: ss
+  server: 46.105.222.156
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 06 - lyqsp
   type: vless
   server: 152.228.162.19
   port: 80
@@ -113,14 +60,137 @@ proxies:
     path: /vless/
     headers:
       Host: 152.228.162.19
+- name: 🇫🇷 法国 (France) 07 - lyqsp
+  type: ss
+  server: 167.17.64.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 08 - lyqsp
+  type: vmess
+  server: 46.105.222.157
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 46.105.222.157
+- name: 🇫🇷 法国 (France) 09 - lyqsp
+  type: ss
+  server: 172.99.189.37
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 10 - lyqsp
+  type: vmess
+  server: 91.134.54.237
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 11 - lyqsp
+  type: vmess
+  server: 167.17.64.251
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇫🇷 法国 (France) 12 - lyqsp
   type: ss
-  server: 38.109.228.210
+  server: 23.162.152.214
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇫🇷 法国 (France) 13 - lyqsp
+  type: ss
+  server: 167.17.64.87
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 14 - lyqsp
+  type: vmess
+  server: 162.19.82.57
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 162.19.82.57
+- name: 🇫🇷 法国 (France) 15 - lyqsp
+  type: ss
+  server: 172.99.189.79
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 16 - lyqsp
+  type: vmess
+  server: 172.99.189.239
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 17 - lyqsp
+  type: vmess
+  server: 46.105.222.156
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 46.105.222.156
+- name: 🇫🇷 法国 (France) 18 - lyqsp
+  type: ss
+  server: 38.109.228.106
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 19 - lyqsp
+  type: vmess
+  server: 23.162.152.123
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 20 - lyqsp
+  type: vmess
+  server: 38.109.228.106
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 38.109.228.106
+- name: 🇫🇷 法国 (France) 21 - lyqsp
   type: vless
   server: 15.224.250.59
   port: 443
@@ -134,30 +204,23 @@ proxies:
     path: /Cpanel/Api/Logs/key=t3btdn8ivej77va5rf87uvm7zrp8vs5k42tdprssm14wd0qv7uvfanc21pkcc17m
     headers:
       Host: 15.224.250.59
-- name: 🇫🇷 法国 (France) 14 - lyqsp
+- name: 🇫🇷 法国 (France) 22 - lyqsp
   type: ss
-  server: 38.109.228.106
+  server: 178.92.58.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 15 - lyqsp
+- name: 🇫🇷 法国 (France) 23 - lyqsp
   type: ss
-  server: 23.162.152.22
+  server: 172.99.189.21
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 16 - lyqsp
-  type: ss
-  server: 38.109.228.149
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 17 - lyqsp
+- name: 🇫🇷 法国 (France) 24 - lyqsp
   type: vmess
-  server: 172.99.189.63
+  server: 172.99.189.21
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -166,14 +229,18 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇷 法国 (France) 18 - lyqsp
-  type: ss
-  server: 167.17.64.253
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇫🇷 法国 (France) 25 - lyqsp
+  type: vmess
+  server: 38.109.228.232
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-- name: 🇫🇷 法国 (France) 19 - lyqsp
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 26 - lyqsp
   type: vmess
   server: 23.162.152.123
   port: 1270
@@ -184,78 +251,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇷 法国 (France) 20 - lyqsp
-  type: ss
-  server: 79.127.134.243
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 21 - lyqsp
-  type: vmess
-  server: 178.93.91.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇫🇷 法国 (France) 22 - lyqsp
-  type: vmess
-  server: 172.99.189.226
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 23 - lyqsp
-  type: vmess
-  server: 23.162.152.28
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 24 - lyqsp
-  type: vmess
-  server: 162.19.82.57
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 162.19.82.57
-- name: 🇫🇷 法国 (France) 25 - lyqsp
-  type: ss
-  server: 167.17.64.22
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 26 - lyqsp
-  type: vmess
-  server: 38.109.228.223
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇫🇷 法国 (France) 27 - lyqsp
   type: vmess
-  server: 172.99.189.113
+  server: 38.109.228.102
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -265,6 +263,83 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇫🇷 法国 (France) 28 - lyqsp
+  type: ss
+  server: 167.17.64.128
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 29 - lyqsp
+  type: ss
+  server: 23.162.152.127
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 30 - lyqsp
+  type: ss
+  server: 178.93.91.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 31 - lyqsp
+  type: ss
+  server: 54.36.209.221
+  port: 22
+  cipher: chacha20-ietf-poly1305
+  password: rvwD6ST56X0IqCVxinkkz7
+  udp: true
+- name: 🇫🇷 法国 (France) 32 - lyqsp
+  type: vmess
+  server: 38.109.228.180
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 33 - lyqsp
+  type: vless
+  server: ov-france1.09vpn.com
+  port: 80
+  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: ov-france1.09vpn.com
+- name: 🇫🇷 法国 (France) 34 - lyqsp
+  type: vmess
+  server: 38.109.228.106
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 38.109.228.106
+- name: 🇫🇷 法国 (France) 35 - lyqsp
+  type: ss
+  server: 172.99.189.176
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 36 - lyqsp
+  type: ss
+  server: 167.17.64.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 37 - lyqsp
   type: vmess
   server: 54.37.131.126
   port: 80
@@ -279,41 +354,30 @@ proxies:
     path: /
     headers:
       Host: google.whatsapp.snapp.torob.basalam.hesanid8.ir.
-- name: 🇫🇷 法国 (France) 29 - lyqsp
+- name: 🇫🇷 法国 (France) 38 - lyqsp
   type: ss
-  server: 46.105.222.153
+  server: 79.127.134.243
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 30 - lyqsp
+- name: 🇫🇷 法国 (France) 39 - lyqsp
   type: ss
-  server: 172.99.189.190
+  server: 172.99.189.179
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 31 - lyqsp
+- name: 🇫🇷 法国 (France) 40 - lyqsp
+  type: ss
+  server: 172.99.189.64
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 41 - lyqsp
   type: vmess
-  server: 178.92.58.44
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇫🇷 法国 (France) 32 - lyqsp
-  type: ss
-  server: 172.99.189.142
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 33 - lyqsp
-  type: vmess
-  server: 38.109.228.180
+  server: 23.162.152.214
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -322,9 +386,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇷 法国 (France) 34 - lyqsp
+- name: 🇫🇷 法国 (France) 42 - lyqsp
   type: vmess
-  server: 91.134.35.106
+  server: 172.99.189.133
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -332,15 +396,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
-- name: 🇫🇷 法国 (France) 35 - lyqsp
-  type: ss
-  server: 172.99.189.176
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 36 - lyqsp
+  servername: ''
+- name: 🇫🇷 法国 (France) 43 - lyqsp
   type: vmess
   server: 172.99.189.174
   port: 1270
@@ -351,80 +408,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇷 法国 (France) 37 - lyqsp
-  type: vmess
-  server: 172.99.189.21
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 38 - lyqsp
-  type: vmess
-  server: 46.105.222.157
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 46.105.222.157
-- name: 🇫🇷 法国 (France) 39 - lyqsp
-  type: ss
-  server: 178.93.91.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 40 - lyqsp
-  type: vless
-  server: ov-france1.09vpn.com
-  port: 80
-  uuid: f5c47e9c-914a-4a91-a81e-a5a77bc10fc1
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: ov-france1.09vpn.com
-- name: 🇫🇷 法国 (France) 41 - lyqsp
-  type: vmess
-  server: 178.92.58.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 42 - lyqsp
-  type: ss
-  server: 46.105.222.156
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 43 - lyqsp
-  type: vmess
-  server: 23.162.152.127
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 - name: 🇫🇷 法国 (France) 44 - lyqsp
   type: vmess
-  server: 46.105.222.153
+  server: 38.109.228.223
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -432,22 +418,47 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 46.105.222.153
+  servername: ''
 - name: 🇫🇷 法国 (France) 45 - lyqsp
   type: ss
-  server: 172.99.189.64
+  server: 167.17.64.253
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇫🇷 法国 (France) 46 - lyqsp
+  type: vless
+  server: 15.224.250.59
+  port: 443
+  uuid: 7122b26b-d44f-4013-84c7-be94e324dea7
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws96-2b5b.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=t3btdn8ivej77va5rf87uvm7zrp8vs5k42tdprssm14wd0qv7uvfanc21pkcc17m
+    headers:
+      Host: 15.224.250.59
+- name: 🇫🇷 法国 (France) 47 - lyqsp
+  type: vmess
+  server: 79.127.134.243
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 79.127.134.243
+- name: 🇫🇷 法国 (France) 48 - lyqsp
   type: ss
-  server: 23.162.152.127
+  server: 79.127.134.243
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 47 - lyqsp
+- name: 🇫🇷 法国 (France) 49 - lyqsp
   type: vmess
   server: 167.17.64.193
   port: 1270
@@ -458,41 +469,35 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇷 法国 (France) 48 - lyqsp
-  type: ss
-  server: 172.99.189.212
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 49 - lyqsp
-  type: ss
-  server: 167.17.64.2
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇫🇷 法国 (France) 50 - lyqsp
-  type: ss
-  server: 38.109.228.53
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  server: 172.99.189.63
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇫🇷 法国 (France) 51 - lyqsp
   type: ss
-  server: 167.17.64.132
+  server: 38.109.228.110
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇫🇷 法国 (France) 52 - lyqsp
-  type: ss
-  server: 54.36.209.221
-  port: 22
-  cipher: chacha20-ietf-poly1305
-  password: rvwD6ST56X0IqCVxinkkz7
+  type: vmess
+  server: 178.93.91.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
 - name: 🇫🇷 法国 (France) 53 - lyqsp
   type: vmess
   server: 23.162.152.126
@@ -506,6 +511,76 @@ proxies:
   servername: ''
 - name: 🇫🇷 法国 (France) 54 - lyqsp
   type: vmess
+  server: 172.99.189.226
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 55 - lyqsp
+  type: ss
+  server: 172.99.189.212
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 56 - lyqsp
+  type: vless
+  server: 15.224.250.59
+  port: 443
+  uuid: 7122b26b-d44f-4013-84c7-be94e324dea7
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aws96-2b5b.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=t3btdn8ivej77va5rf87uvm7zrp8vs5k42tdprssm14wd0qv7uvfanc21pkcc17m
+    headers:
+      Host: 15.224.250.59
+- name: 🇫🇷 法国 (France) 57 - lyqsp
+  type: ss
+  server: 38.109.228.144
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 58 - lyqsp
+  type: vmess
+  server: 79.127.134.243
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 79.127.134.243
+- name: 🇫🇷 法国 (France) 59 - lyqsp
+  type: vless
+  server: ov-france1.09vpn.com
+  port: 80
+  uuid: f5c47e9c-914a-4a91-a81e-a5a77bc10fc1
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: ov-france1.09vpn.com
+- name: 🇫🇷 法国 (France) 60 - lyqsp
+  type: ss
+  server: 46.105.222.154
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 61 - lyqsp
+  type: vmess
   server: 178.93.91.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -515,142 +590,42 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 178.93.91.8
-- name: 🇫🇷 法国 (France) 55 - lyqsp
-  type: ss
-  server: 167.17.64.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 56 - lyqsp
-  type: ss
-  server: 38.109.228.110
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 57 - lyqsp
-  type: ss
-  server: 172.99.189.71
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 58 - lyqsp
+- name: 🇫🇷 法国 (France) 62 - lyqsp
   type: ss
   server: 38.109.228.162
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 59 - lyqsp
-  type: vmess
-  server: 178.92.58.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: None
-- name: 🇫🇷 法国 (France) 60 - lyqsp
-  type: ss
-  server: 167.17.64.175
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 61 - lyqsp
-  type: ss
-  server: 38.109.228.202
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 62 - lyqsp
-  type: ss
-  server: 172.99.189.179
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇫🇷 法国 (France) 63 - lyqsp
-  type: vmess
-  server: 172.99.189.133
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 64 - lyqsp
   type: ss
-  server: 46.105.222.154
+  server: 38.109.228.149
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- name: 🇫🇷 法国 (France) 64 - lyqsp
+  type: vless
+  server: 185.126.66.96
+  port: 24450
+  uuid: cefdbe02-105f-4b6c-89ec-dffae73de9a6
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 84-38-184-32.sslip.io
+  network: ws
+  ws-opts:
+    path: /region-2
+    headers:
+      Host: 84-38-184-32.sslip.io
 - name: 🇫🇷 法国 (France) 65 - lyqsp
   type: ss
-  server: 167.17.64.87
+  server: 167.17.64.2
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇫🇷 法国 (France) 66 - lyqsp
-  type: ss
-  server: 38.109.228.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 67 - lyqsp
-  type: ss
-  server: 172.99.189.37
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 68 - lyqsp
-  type: ss
-  server: 38.109.228.144
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 69 - lyqsp
-  type: ss
-  server: 178.92.58.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 70 - lyqsp
-  type: vmess
-  server: 38.109.228.21
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 71 - lyqsp
-  type: vmess
-  server: 91.134.54.237
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇫🇷 法国 (France) 72 - lyqsp
   type: vmess
   server: 38.109.228.106
   port: 1270
@@ -661,9 +636,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇷 法国 (France) 73 - lyqsp
+- name: 🇫🇷 法国 (France) 67 - lyqsp
   type: vmess
-  server: 23.162.152.214
+  server: 23.162.152.28
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -672,29 +647,77 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇷 法国 (France) 74 - lyqsp
+- name: 🇫🇷 法国 (France) 68 - lyqsp
+  type: vmess
+  server: 178.92.58.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇫🇷 法国 (France) 69 - lyqsp
+  type: ss
+  server: 38.109.228.100
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 70 - lyqsp
+  type: vmess
+  server: 178.92.58.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: None
+- name: 🇫🇷 法国 (France) 71 - lyqsp
   type: ss
   server: 79.127.169.139
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 75 - lyqsp
-  type: vless
-  server: ov-france1.09vpn.com
-  port: 80
-  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
+- name: 🇫🇷 法国 (France) 72 - lyqsp
+  type: ss
+  server: 167.17.64.3
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: false
+- name: 🇫🇷 法国 (France) 73 - lyqsp
+  type: ss
+  server: 38.109.228.202
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 74 - lyqsp
+  type: vmess
+  server: 46.105.222.156
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: ov-france1.09vpn.com
+  servername: None
+- name: 🇫🇷 法国 (France) 75 - lyqsp
+  type: ss
+  server: 172.99.189.190
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 - name: 🇫🇷 法国 (France) 76 - lyqsp
   type: vmess
-  server: 79.127.134.243
+  server: 172.99.189.113
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -705,7 +728,7 @@ proxies:
   servername: ''
 - name: 🇫🇷 法国 (France) 77 - lyqsp
   type: vmess
-  server: 162.19.82.57
+  server: 79.127.134.243
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -713,8 +736,94 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: None
+  servername: ''
 - name: 🇫🇷 法国 (France) 78 - lyqsp
+  type: ss
+  server: 172.99.189.71
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 79 - lyqsp
+  type: vmess
+  server: 178.92.58.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 80 - lyqsp
+  type: vmess
+  server: 167.17.64.54
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇫🇷 法国 (France) 81 - lyqsp
+  type: ss
+  server: 54.36.209.221
+  port: 22
+  cipher: chacha20-ietf-poly1305
+  password: rvwD6ST56X0IqCVxinkkz7
+  udp: true
+- name: 🇫🇷 法国 (France) 82 - lyqsp
+  type: vmess
+  server: 23.162.152.127
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 83 - lyqsp
+  type: ss
+  server: 167.17.64.132
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 84 - lyqsp
+  type: vmess
+  server: 38.109.228.21
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 85 - lyqsp
+  type: ss
+  server: 38.109.228.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 86 - lyqsp
+  type: ss
+  server: 172.99.189.142
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 87 - lyqsp
+  type: ss
+  server: 23.162.152.22
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 88 - lyqsp
   type: vmess
   server: 172.99.189.179
   port: 11371
@@ -725,9 +834,27 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇫🇷 法国 (France) 79 - lyqsp
+- name: 🇫🇷 法国 (France) 89 - lyqsp
   type: vmess
-  server: 178.92.58.8
+  server: 172.99.189.21
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇫🇷 法国 (France) 90 - lyqsp
+  type: ss
+  server: 46.105.222.156
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 法国 (France) 91 - lyqsp
+  type: vmess
+  server: 162.19.82.57
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -736,38 +863,34 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: None
-- name: 🇫🇷 法国 (France) 80 - lyqsp
+- name: 🇫🇷 法国 (France) 92 - lyqsp
   type: ss
-  server: 167.17.64.128
+  server: 38.109.228.210
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇫🇷 法国 (France) 81 - lyqsp
-  type: ss
-  server: 38.109.228.100
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 82 - lyqsp
-  type: ss
-  server: 172.99.189.21
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇫🇷 法国 (France) 83 - lyqsp
-  type: vmess
-  server: 167.17.64.251
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇫🇷 法国 (France) 93 - lyqsp
+  type: vless
+  server: 15.224.250.59
+  port: 443
+  uuid: 7122b26b-d44f-4013-84c7-be94e324dea7
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: aws96-2b5b.ir-learn.com
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=t3btdn8ivej77va5rf87uvm7zrp8vs5k42tdprssm14wd0qv7uvfanc21pkcc17m
+    headers:
+      Host: 15.224.250.59
+- name: 🇫🇷 法国 (France) 94 - lyqsp
+  type: ss
+  server: 46.105.222.153
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -856,6 +979,17 @@ proxy-groups:
   - 🇫🇷 法国 (France) 81 - lyqsp
   - 🇫🇷 法国 (France) 82 - lyqsp
   - 🇫🇷 法国 (France) 83 - lyqsp
+  - 🇫🇷 法国 (France) 84 - lyqsp
+  - 🇫🇷 法国 (France) 85 - lyqsp
+  - 🇫🇷 法国 (France) 86 - lyqsp
+  - 🇫🇷 法国 (France) 87 - lyqsp
+  - 🇫🇷 法国 (France) 88 - lyqsp
+  - 🇫🇷 法国 (France) 89 - lyqsp
+  - 🇫🇷 法国 (France) 90 - lyqsp
+  - 🇫🇷 法国 (France) 91 - lyqsp
+  - 🇫🇷 法国 (France) 92 - lyqsp
+  - 🇫🇷 法国 (France) 93 - lyqsp
+  - 🇫🇷 法国 (France) 94 - lyqsp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -944,5 +1078,16 @@ proxy-groups:
   - 🇫🇷 法国 (France) 81 - lyqsp
   - 🇫🇷 法国 (France) 82 - lyqsp
   - 🇫🇷 法国 (France) 83 - lyqsp
+  - 🇫🇷 法国 (France) 84 - lyqsp
+  - 🇫🇷 法国 (France) 85 - lyqsp
+  - 🇫🇷 法国 (France) 86 - lyqsp
+  - 🇫🇷 法国 (France) 87 - lyqsp
+  - 🇫🇷 法国 (France) 88 - lyqsp
+  - 🇫🇷 法国 (France) 89 - lyqsp
+  - 🇫🇷 法国 (France) 90 - lyqsp
+  - 🇫🇷 法国 (France) 91 - lyqsp
+  - 🇫🇷 法国 (France) 92 - lyqsp
+  - 🇫🇷 法国 (France) 93 - lyqsp
+  - 🇫🇷 法国 (France) 94 - lyqsp
 rules:
 - MATCH,PROXIES
