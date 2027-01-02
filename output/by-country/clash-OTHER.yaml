@@ -5,30 +5,50 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - lyqsp
-  type: vless
-  server: 104.21.46.87
-  port: 443
-  uuid: 1bcc3093-5dc5-45a1-becc-4bf133cb1267
+  type: vmess
+  server: 104.21.0.1
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: lunex.zonexbest.xyz
+  servername: v2ray1.dozapp.xyz
   network: ws
   ws-opts:
-    path: /Lunex
+    path: /lMnsZUN4/
     headers:
-      Host: lunex.zonexbest.xyz
+      Host: v2ray1.dozapp.xyz
+- name: 🌐 其他地区 (Other) 02 - lyqsp
+  type: vmess
+  server: 104.18.32.47
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: v2ray1.dozapp.xyz
+  network: ws
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🌐 其他地区 (Other) 01 - lyqsp
+  - 🌐 其他地区 (Other) 02 - lyqsp
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🌐 其他地区 (Other) 01 - lyqsp
+  - 🌐 其他地区 (Other) 02 - lyqsp
 rules:
 - MATCH,PROXIES
